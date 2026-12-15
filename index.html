@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Listening 6 · Healthy Moves</title>
+<meta name="claude:search" content="An interactive IELTS Listening practice test with four recordings and 40 self-marking questions: notes, multiple choice, matching, choose two and a flow chart. Students warm up with vocabulary flip cards, see why each wrong answer is wrong, replay the exact moment in the recording, and get a mistake profile, band score and certificate. Animated health design with a beating heart, a heart-rate line, flowing ribbons and a bouncing equaliser.">
+<style>
+:root{
+  --deep:#14142b; --navy:#a3005a; --ocean:#ff1f8e; --aqua:#00d1c1; --aqua2:#7af5ea;
+  --coral:#ff1f8e; --coral2:#ff5fb4; --sun:#ffe14d; --lime:#00d1c1; --violet:#8b5cf6;
+  --ink:#14142b; --soft:#fff0f7; --card:#ffffff; --line:#ffd0e6;
+  --ok:#14b86a; --bad:#ef3b5d; --amber:#f59e0b;
+  --r:18px;
+}
+*{box-sizing:border-box}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI","Trebuchet MS",Tahoma,Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);
+  background:linear-gradient(180deg,#ffe6f2 0%,#fff7fb 40%,#e6fffc 100%);min-height:100vh}
+.ar{font-family:Tahoma,"Segoe UI",Arial,sans-serif;direction:rtl;unicode-bidi:isolate}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+input,select{font-family:inherit}
+
+/* ===== top bar ===== */
+.top{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,var(--deep),#3a0d3a 55%,var(--navy));color:#fff;box-shadow:0 4px 18px rgba(20,20,43,.45)}
+.top-in{max-width:1150px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px}
+.brand .logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--aqua),var(--coral));display:grid;place-items:center;font-size:22px;animation:bob 3s ease-in-out infinite}
+.brand small{display:block;font-weight:600;font-size:12px;opacity:.8;letter-spacing:1px}
+.nav{display:flex;gap:5px;flex-wrap:wrap;margin-left:auto}
+.nav button{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.18);padding:6px 10px;border-radius:999px;font-size:14px;font-weight:700;transition:.2s}
+.nav button:hover{background:rgba(255,255,255,.22);transform:translateY(-1px)}
+.nav button.on{background:linear-gradient(90deg,var(--aqua),var(--aqua2));color:var(--deep);border-color:transparent}
+.nav button .tick{color:var(--lime);margin-left:4px}
+.tools{display:flex;gap:6px}
+.tools button{background:var(--sun);color:var(--deep);border:0;border-radius:10px;padding:7px 11px;font-weight:800;font-size:15px}
+.tools button.arbtn{background:#fff;min-width:42px}
+.tools button.arbtn.on{background:var(--lime)}
+.prog{height:6px;background:rgba(255,255,255,.15)}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--aqua),var(--sun),var(--coral));transition:width .4s}
+
+main{max-width:1150px;margin:0 auto;padding:22px 16px 120px}
+.view{display:none;animation:rise .45s ease}
+.view.on{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-4px) rotate(4deg)}}
+
+/* ===== hero ===== */
+.hero{position:relative;overflow:hidden;border-radius:28px;min-height:440px;color:#fff;
+  background:radial-gradient(ellipse at 50% 120%,#ff1f8e55 0%,transparent 60%),linear-gradient(160deg,#14142b 0%,#2a0f3f 55%,#4a0b3a 100%);box-shadow:0 18px 40px rgba(163,0,90,.35)}
+.hero-txt{position:relative;z-index:4;padding:38px 36px 0;max-width:620px}
+.pill{display:inline-block;background:rgba(0,209,193,.15);border:1px solid rgba(0,209,193,.6);color:#7af5ea;border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700;letter-spacing:1px}
+.hero h1{font-size:50px;line-height:1.05;margin:14px 0 8px;font-weight:900}
+.hero h1 span{background:linear-gradient(90deg,#ff1f8e,#ffe14d,#00d1c1);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shimmer 4s linear infinite}
+@keyframes shimmer{to{background-position:200% 0}}
+.hero p{font-size:19px;opacity:.95;margin:0 0 18px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border:0;border-radius:14px;padding:12px 20px;font-weight:800;font-size:17px;transition:.2s;box-shadow:0 6px 0 rgba(0,0,0,.15)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.btn.sun{background:var(--sun);color:var(--deep)}
+.btn.coral{background:linear-gradient(90deg,var(--coral),var(--coral2));color:#fff}
+.btn.aqua{background:linear-gradient(90deg,var(--aqua),var(--aqua2));color:var(--deep)}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:2px solid rgba(255,255,255,.5);box-shadow:none}
+.btn.navy{background:var(--deep);color:#fff}
+.btn.lime{background:var(--lime);color:var(--deep)}
+.btn.white{background:#fff;color:var(--navy);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.glow{position:absolute;z-index:1;border-radius:50%;filter:blur(40px);opacity:.45;animation:drift2 9s ease-in-out infinite alternate}
+.glow.g1{width:260px;height:260px;right:8%;top:20px;background:#ff1f8e}
+.glow.g2{width:220px;height:220px;right:30%;top:160px;background:#00d1c1;animation-duration:11s}
+@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(-40px,30px)}}
+.heart{position:absolute;z-index:3;right:12%;top:46px;width:200px;animation:beat 1s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.12)}30%{transform:scale(1)}45%{transform:scale(1.08)}}
+.ecg{position:absolute;z-index:3;left:52%;right:0;bottom:84px;height:80px;opacity:.9}
+.ecg path{fill:none;stroke:#7af5ea;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:trace 3.2s linear infinite;filter:drop-shadow(0 0 6px #00d1c1)}
+@keyframes trace{to{stroke-dashoffset:0}}
+.ribbons{position:absolute;z-index:2;right:0;top:0;width:60%;height:100%}
+.ribbons path{fill:none;stroke-width:10;stroke-linecap:round;opacity:.75;stroke-dasharray:60 30;animation:flow2 6s linear infinite}
+@keyframes flow2{to{stroke-dashoffset:-540}}
+.spark{position:absolute;bottom:-30px;z-index:2;color:#ffe14d;text-shadow:0 0 10px #ff1f8e;animation:rise2 linear infinite;opacity:0}
+@keyframes rise2{0%{opacity:0;transform:translateY(0) rotate(0)}15%{opacity:.95}100%{opacity:0;transform:translateY(-420px) rotate(90deg)}}
+.eqbar{position:absolute;left:0;right:0;bottom:0;height:70px;z-index:3;display:flex;align-items:flex-end;gap:5px;padding:0 14px;opacity:.85}
+.eqbar i{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#ffe14d,#ff1f8e 60%,#00d1c1);animation:eqb 1s ease-in-out infinite alternate}
+@keyframes eqb{from{height:12%}to{height:100%}}
+@media(max-width:900px){.heart{width:120px;right:4%;top:230px;opacity:.7}.ribbons{width:100%;opacity:.5}}
+.flow{background:#fff7fb;border:2px solid var(--line);border-radius:16px;padding:14px;text-align:center}
+.flow h4{margin:0 0 10px;font-size:20px;letter-spacing:1px;color:var(--navy);text-transform:uppercase}
+.fstep{background:#fff;border:2px solid #ffc1dd;border-radius:14px;padding:10px 14px;max-width:640px;margin:0 auto;line-height:2}
+.fstep .fb{text-align:left;line-height:1.5}
+.farrow{font-size:26px;color:var(--ocean);line-height:1.2;animation:bob 2s ease-in-out infinite}
+
+
+/* ===== cards ===== */
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:38px}.whale{width:200px;top:230px;opacity:.7}}
+@media(max-width:620px){.g4,.g2{grid-template-columns:1fr}.hero-txt{padding:26px 20px 0}}
+.card{background:var(--card);border-radius:var(--r);padding:20px;box-shadow:0 8px 24px rgba(120,0,70,.09);border:1px solid #ffe3f0}
+.pcard{position:relative;overflow:hidden;border-radius:22px;padding:20px;color:#fff;cursor:pointer;transition:.25s;min-height:170px}
+.pcard:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 16px 30px rgba(0,0,0,.2)}
+.pcard .big{font-size:42px;position:absolute;right:14px;bottom:6px;opacity:.9;animation:bob 3.5s ease-in-out infinite}
+.pcard h3{margin:0 0 4px;font-size:22px}
+.pcard p{margin:0;font-size:15px;opacity:.95;max-width:80%}
+.pc1{background:linear-gradient(135deg,#ff1f8e,#ff5fb4)}
+.pc2{background:linear-gradient(135deg,#00a89b,#00d1c1)}
+.pc3{background:linear-gradient(135deg,#2a0f3f,#5b2a86)}
+.pc4{background:linear-gradient(135deg,#ff8a00,#ffd000)}
+.sec-title{display:flex;align-items:center;gap:12px;margin:30px 0 14px}
+.sec-title h2{margin:0;font-size:28px}
+.sec-title .ico{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:26px;color:#fff;background:linear-gradient(135deg,var(--ocean),var(--coral))}
+.howto li{margin:6px 0}
+.note-ar{display:none;margin-top:6px;color:#4d2d45;font-size:17px}
+body.showar .note-ar{display:block}
+
+/* ===== warm-up ===== */
+.wtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.wtabs button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-weight:800;color:var(--navy)}
+.wtabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.word{perspective:900px;height:130px;cursor:pointer}
+.word .in{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.word.flip .in{transform:rotateY(180deg)}
+.word .f,.word .b{position:absolute;inset:0;border-radius:16px;padding:14px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center}
+.word .f{background:linear-gradient(135deg,#fff,#fff1f8);border:2px solid #ffc7e0}
+.word .f b{font-size:21px;color:var(--navy)}
+.word .f span{font-size:14px;color:#6a4d63}
+.word .b{transform:rotateY(180deg);background:linear-gradient(135deg,var(--deep),var(--ocean));color:#fff}
+.word .b .ar{font-size:22px;font-weight:700;color:var(--sun)}
+.word .b small{font-size:14px;opacity:.9}
+.predict{margin-top:20px}
+.pq{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;border-radius:14px;background:#fffaf6;border:1px solid var(--line);margin:8px 0}
+.pq .n{background:var(--coral);color:#fff;font-weight:800;border-radius:10px;padding:2px 10px}
+.pq .txt{flex:1;min-width:220px}
+.pq .chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:15px;font-weight:700;color:var(--navy)}
+.chip.right{background:var(--ok);border-color:var(--ok);color:#fff;animation:pop .35s}
+.chip.wrong{background:#ffe3e8;border-color:var(--bad);color:var(--bad);animation:shake .35s}
+@keyframes pop{50%{transform:scale(1.15)}}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.why{width:100%;font-size:15px;color:#4d2d45;display:none}
+.pq.done .why{display:block}
+.tipbox{border-left:6px solid var(--sun);background:#fffbea;border-radius:12px;padding:12px 16px;margin:12px 0}
+
+/* ===== test ===== */
+.phead{border-radius:24px;padding:22px 24px;color:#fff;position:relative;overflow:hidden;margin-bottom:16px}
+.phead h2{margin:0;font-size:30px}
+.phead p{margin:4px 0 0;opacity:.95}
+.phead .emo{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:60px;animation:bob 3s ease-in-out infinite}
+.player{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 8px 20px rgba(120,0,70,.1);margin-bottom:16px;border:2px solid #ffdcec}
+.play{width:56px;height:56px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--coral),var(--coral2));color:#fff;font-size:24px;box-shadow:0 6px 14px rgba(230,57,120,.4);transition:.2s}
+.play:hover{transform:scale(1.07)}
+.play.playing{animation:pulse 1.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(230,57,120,.55)}100%{box-shadow:0 0 0 18px rgba(230,57,120,0)}}
+.track{flex:1;min-width:180px}
+.bar{height:12px;border-radius:999px;background:#fde6d8;position:relative;cursor:pointer;overflow:hidden}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--aqua),var(--ocean),var(--coral))}
+.time{font-size:14px;color:#6a4d63;margin-top:4px;display:flex;justify-content:space-between}
+.eq{display:flex;gap:3px;align-items:flex-end;height:26px}
+.eq b{width:5px;background:var(--aqua);border-radius:3px;height:6px}
+.playing~.eq b,.eq.on b{animation:eq .9s ease-in-out infinite}
+.eq b:nth-child(2){animation-delay:.15s}.eq b:nth-child(3){animation-delay:.3s}.eq b:nth-child(4){animation-delay:.45s}.eq b:nth-child(5){animation-delay:.6s}
+@keyframes eq{0%,100%{height:5px}50%{height:24px}}
+.speed{border:2px solid var(--line);border-radius:10px;padding:5px 8px;background:#fff;font-weight:700;color:var(--navy)}
+.small-btn{border:2px solid var(--line);background:#fff;border-radius:10px;padding:5px 10px;font-weight:700;color:var(--navy);font-size:15px}
+.aerr{display:none;width:100%;background:#fff1f3;border:1px solid #ffc2cc;border-radius:12px;padding:10px;font-size:15px}
+.qblock{background:#fff;border-radius:20px;padding:20px 22px;margin-bottom:16px;box-shadow:0 8px 22px rgba(120,0,70,.08);border:1px solid #ffe3f0}
+.qblock h3{margin:0 0 4px;font-size:20px;color:var(--navy)}
+.instr{color:#4d2d45;margin:0 0 12px}
+.instr b{color:var(--coral)}
+.notes{background:linear-gradient(180deg,#fffcf9,#fff6fa);border:2px dashed #ffc1dd;border-radius:16px;padding:16px 18px}
+.notes h4{text-align:center;margin:0 0 10px;font-size:20px;letter-spacing:1px;color:var(--navy)}
+.nl{margin:10px 0;display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.nl.sub{padding-left:22px}
+.nl .lbl{font-weight:700}
+.qn{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:9px;background:var(--navy);color:#fff;font-weight:800;font-size:15px;padding:0 6px}
+.gap{border:2px solid #ffb3d6;border-radius:10px;padding:6px 10px;font-size:17px;width:190px;background:#fff;transition:.2s;color:var(--deep);font-weight:600}
+.gap:focus{outline:none;border-color:var(--ocean);box-shadow:0 0 0 4px rgba(255,31,142,.15)}
+.gap.ok{border-color:var(--ok);background:#e8fbf1}
+.gap.bad{border-color:var(--bad);background:#fff0f3}
+.gap.warn{border-color:var(--amber);background:#fff8e6}
+.mcq{margin:14px 0;padding:12px 14px;border-radius:14px;background:#fbfdff;border:1px solid #ffe3f0}
+.mcq .stem{font-weight:700;margin-bottom:6px;display:flex;gap:8px;align-items:flex-start}
+.opt{display:flex;align-items:center;gap:10px;padding:8px 12px;margin:5px 0;border-radius:12px;border:2px solid transparent;cursor:pointer;transition:.15s;background:#fff}
+.opt:hover{border-color:#ffcfb3;background:#fff6f0}
+.opt input{width:20px;height:20px;accent-color:var(--ocean)}
+.opt .L{font-weight:800;color:var(--ocean);width:20px}
+.opt.sel{border-color:var(--ocean);background:#ffefe3}
+.opt.right{border-color:var(--ok);background:#e8fbf1}
+.opt.wrongsel{border-color:var(--bad);background:#fff0f3}
+.mark{display:inline-block;font-weight:800;margin-left:6px}
+.fb{display:none;margin-top:8px;border-radius:12px;padding:10px 14px;font-size:16px;background:#fff7f1;border-left:5px solid var(--ocean)}
+.fb.show{display:block;animation:rise .35s}
+.fb .ev{background:#fff;border-radius:10px;padding:8px 10px;margin:6px 0;border:1px solid #f6e0d3;font-style:italic}
+.fb .ev mark{background:#c9f7df;padding:0 3px;border-radius:4px;font-style:normal;font-weight:700}
+.fb .ev s{color:#c03a52}
+.fb .trap{color:#9a3412;font-size:15px}
+.whynot{background:#fff4f6;border:1px solid #ffd0d9;border-radius:10px;padding:7px 10px;margin:6px 0;font-size:16px}
+.whynot b{color:var(--bad)}
+.fbtools{margin-top:6px;display:flex;gap:8px;flex-wrap:wrap}
+.replay{background:linear-gradient(90deg,#fff3d6,#fff);border-color:#00d1c1}
+.replay:hover{background:var(--aqua);color:var(--deep)}
+.etag{display:inline-block;font-size:13px;font-weight:800;border-radius:999px;padding:2px 10px;margin-left:6px;vertical-align:middle;background:#eef2ff;color:#3730a3}
+.et-trap{background:#ffe4e6;color:#be123c}.et-spelling{background:#fef3c7;color:#92400e}.et-plural{background:#e0f2fe;color:#075985}.et-limit{background:#ede9fe;color:#5b21b6}
+.et-repeat{background:#fce7f3;color:#9d174d}.et-incomplete{background:#dcfce7;color:#166534}.et-blank{background:#f1f5f9;color:#334155}
+.prof .row span{width:260px}
+.fb .msg{font-weight:700}
+.fb.okf{border-left-color:var(--ok)}
+.fb.badf{border-left-color:var(--bad)}
+.fb.warnf{border-left-color:var(--amber)}
+.checkrow{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.pscore{font-weight:800;font-size:20px;color:var(--navy)}
+
+.vtable{width:100%;border-collapse:collapse;margin-top:6px;background:#fff;border-radius:12px;overflow:hidden}
+.vtable th{background:var(--deep);color:#fff;text-align:left;padding:8px 10px;font-size:15px;letter-spacing:.5px}
+.vtable td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:middle}
+.box{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 14px;background:#fffaf6;border:2px solid var(--line);border-radius:14px;padding:12px 16px;margin:8px 0 14px}
+.box h4{grid-column:1/-1;margin:0 0 4px;text-align:center;color:var(--navy)}
+.box div b{color:var(--ocean);display:inline-block;width:22px}
+.mrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 10px;border-radius:12px;margin:6px 0;background:#fffcf9;border:1px solid #ffe3f0}
+.mrow .loc{font-weight:700;min-width:150px}
+.msel{font-size:17px;font-weight:800;border:2px solid #ffb3d6;border-radius:10px;padding:6px 10px;background:#fff;color:var(--deep);min-width:76px}
+.msel.ok{border-color:var(--ok);background:#e8fbf1}.msel.bad{border-color:var(--bad);background:#fff0f3}
+.mrow .fb{width:100%}
+@media(max-width:620px){.vtable th,.vtable td{padding:6px;font-size:15px}.vtable .gap{width:120px!important}}
+/* dock */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(18,10,58,.95);backdrop-filter:blur(6px);padding:8px 10px}
+.dock-in{max-width:1150px;margin:0 auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center;justify-content:center}
+.dock .d{width:30px;height:30px;border-radius:8px;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:13px;font-weight:800;transition:.15s}
+.dock .d.ans{background:var(--aqua);color:var(--deep)}
+.dock .d.ok{background:var(--ok);color:#fff}
+.dock .d.bad{background:var(--bad);color:#fff}
+.dock .d.warn{background:var(--amber);color:#fff}
+.dock .sep{width:8px}
+.dock .cnt{color:#fff;font-weight:800;margin-left:10px;font-size:15px}
+
+/* results */
+.scorebig{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.ring{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;position:relative}
+.ring .c{width:150px;height:150px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center}
+.ring .c b{font-size:44px;color:var(--navy);line-height:1}
+.ring .c span{font-size:15px;color:#6a4d63}
+.band{font-size:64px;font-weight:900;background:linear-gradient(90deg,var(--coral),var(--sun));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.bars .row{display:flex;align-items:center;gap:10px;margin:8px 0}
+.bars .row span{width:230px;font-weight:700;font-size:16px}
+.bars .track2{flex:1;height:18px;border-radius:999px;background:#fdeee4;overflow:hidden}
+.bars .track2 i{display:block;height:100%;border-radius:999px;transition:width 1s}
+.bars .row em{width:60px;text-align:right;font-style:normal;font-weight:800}
+.next li{margin:6px 0}
+table.bt{border-collapse:collapse;font-size:15px;width:100%}
+table.bt td,table.bt th{border:1px solid #f9dccb;padding:4px 8px;text-align:center}
+table.bt th{background:#fff0e6}
+table.bt tr.me td{background:#fff3c4;font-weight:800}
+
+/* certificate */
+.cert{max-width:860px;margin:0 auto;background:#fff;border-radius:22px;padding:14px;box-shadow:0 14px 40px rgba(7,26,74,.2)}
+.cert-in{border:6px double var(--ocean);border-radius:16px;padding:36px 30px;text-align:center;position:relative;overflow:hidden;
+  background:radial-gradient(circle at 10% 10%,#fff1f8,transparent 40%),radial-gradient(circle at 90% 90%,#fff3d6,transparent 40%)}
+.cert h2{font-size:40px;margin:6px 0;color:var(--navy);letter-spacing:2px}
+.cert .nm{font-size:38px;font-weight:900;color:var(--coral);border-bottom:3px solid var(--sun);display:inline-block;padding:0 20px;margin:10px 0}
+.cert .meta{display:flex;justify-content:space-around;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cert .meta div{background:#fff6fa;border-radius:12px;padding:8px 16px}
+.cert .meta b{display:block;font-size:26px;color:var(--navy)}
+.namein{font-size:18px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);width:280px}
+
+footer{text-align:center;color:#6a4d63;font-size:15px;padding:20px 10px 90px}
+footer b{color:var(--navy)}
+.toast{position:fixed;left:50%;top:80px;transform:translateX(-50%) translateY(-30px);opacity:0;background:var(--deep);color:#fff;padding:12px 20px;border-radius:14px;z-index:100;transition:.35s;font-weight:700;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:99}
+.badge{display:inline-flex;align-items:center;gap:6px;background:#fff7d6;border:2px solid var(--sun);border-radius:999px;padding:4px 12px;font-weight:800;margin:4px}
+@media print{
+  body *{visibility:hidden}
+  #certPrint,#certPrint *{visibility:visible}
+  #certPrint{position:absolute;left:0;top:0;width:100%;box-shadow:none}
+  .top,.dock{display:none}
+}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div class="toast" id="toast"></div>
+
+<header class="top">
+  <div class="top-in">
+    <div class="brand"><div class="logo">💓</div><div>IELTS Listening 6<small>LSC 0316 · HEALTHY MOVES</small></div></div>
+    <nav class="nav" id="nav">
+      <button data-v="home" class="on">Start</button>
+      <button data-v="warm">Warm-up</button>
+      <button data-v="p1">Part 1</button>
+      <button data-v="p2">Part 2</button>
+      <button data-v="p3">Part 3</button>
+      <button data-v="p4">Part 4</button>
+      <button data-v="res">Results</button>
+    </nav>
+    <div class="tools">
+      <button class="arbtn" id="arBtn" title="Arabic help on/off">ع</button>
+      <button id="saveBtn" title="Save your answers to a file">💾 Save</button>
+      <button id="loadBtn" title="Load answers from a file">📂 Load</button>
+      <input type="file" id="loadFile" accept=".json,application/json" hidden>
+    </div>
+  </div>
+  <div class="prog"><i id="progBar"></i></div>
+</header>
+
+<main>
+<!-- ================= HOME ================= -->
+<section class="view on" id="v-home">
+  <div class="hero">
+    <div class="glow g1"></div><div class="glow g2"></div>
+    <svg class="ribbons" viewBox="0 0 700 440" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 380 C120 300 200 420 320 330 S520 200 700 260" stroke="#ff1f8e"/>
+      <path d="M0 330 C150 260 240 360 360 280 S560 160 700 200" stroke="#00d1c1" style="animation-duration:8s"/>
+      <path d="M0 410 C140 360 260 440 400 380 S600 300 700 330" stroke="#ffe14d" style="animation-duration:10s"/>
+    </svg>
+    <div id="sky"></div>
+    <div class="hero-txt">
+      <span class="pill">NEW BATCH 202620 · TEST 6 · PEOPLE &amp; HEALTH</span>
+      <h1>IELTS Listening<br><span>Healthy Moves</span></h1>
+      <p>Four recordings, 40 questions. Turning old photos into digital files, big changes at a school, two students planning research on sleep and dreams, and why dancing is so good for your body and your brain.</p>
+      <p class="note-ar ar" style="color:#fff">أربعة تسجيلات و٤٠ سؤالاً: تحويل الصور القديمة إلى ملفات رقمية، تغييرات كبيرة في مدرسة، طالبان يخططان لبحث عن النوم والأحلام، ولماذا الرقص مفيد للجسم والدماغ.</p>
+      <div class="cta">
+        <button class="btn aqua" data-go="warm">✨ Warm-up first</button>
+        <button class="btn coral" data-go="p1">🎧 Start Part 1</button>
+      </div>
+    </div>
+    <svg class="heart" viewBox="0 0 200 180" aria-hidden="true"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5fb4"/><stop offset="1" stop-color="#ff1f8e"/></linearGradient></defs>
+      <path d="M100 170 C40 120 0 90 0 50 C0 20 24 0 52 0 C74 0 90 12 100 30 C110 12 126 0 148 0 C176 0 200 20 200 50 C200 90 160 120 100 170Z" fill="url(#hg)"/>
+      <path d="M30 80 H70 L82 55 L98 110 L112 70 L122 80 H170" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="ecg" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 H180 L200 20 L220 80 L240 10 L262 60 L280 50 H520 L540 20 L560 80 L580 10 L602 60 L620 50 H860 L880 20 L900 80 L920 10 L942 60 L960 50 H1200"/></svg>
+    <div class="eqbar" id="eq"></div>
+  </div>
+
+  <div class="sec-title"><div class="ico">🧭</div><h2>Your four tracks</h2></div>
+  <div class="grid g4">
+    <div class="pcard pc1" data-go="p1"><h3>Part 1</h3><p>Questions 1–10 · Copying old photos</p><div class="big">📸</div></div>
+    <div class="pcard pc2" data-go="p2"><h3>Part 2</h3><p>Questions 11–20 · Changes at Minster Park school</p><div class="big">🏫</div></div>
+    <div class="pcard pc3" data-go="p3"><h3>Part 3</h3><p>Questions 21–30 · Planning research on sleep</p><div class="big">😴</div></div>
+    <div class="pcard pc4" data-go="p4"><h3>Part 4</h3><p>Questions 31–40 · Health benefits of dance</p><div class="big">💓</div></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card">
+      <h3 style="margin-top:0">🧭 How it works</h3>
+      <ol class="howto">
+        <li><b>Warm-up:</b> learn the key words and predict what kind of word goes in each gap.</li>
+        <li><b>Listen:</b> play each part once, like the real test, and answer as you listen.</li>
+        <li><b>Check:</b> press <i>Check Part</i> to see the exact line from the recording for every answer.</li>
+        <li><b>Results:</b> get your band score, a breakdown by question type, and your certificate.</li>
+      </ol>
+      <p class="note-ar ar">ابدأ بالإحماء، ثم استمع لكل جزء مرة واحدة وأجب. اضغط "Check Part" لترى الجملة الدقيقة من التسجيل لكل إجابة.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">💡 Exam rules to remember</h3>
+      <ul class="howto">
+        <li>Spelling counts. A wrongly spelt answer is wrong.</li>
+        <li>Obey the word limit. Too many words means the answer is wrong.</li>
+        <li>Don't repeat words that are already in the sentence.</li>
+        <li>Use <b>💾 Save</b> to keep your answers in a file and <b>📂 Load</b> to continue later.</li>
+      </ul>
+      <p class="note-ar ar">التهجئة مهمة، والتزم بعدد الكلمات المسموح، ولا تكرر الكلمات الموجودة في الجملة.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WARM-UP ================= -->
+<section class="view" id="v-warm">
+  <div class="sec-title"><div class="ico">🌊</div><h2>Warm-up: words &amp; predictions</h2></div>
+  <p>Tap a card to flip it and see the meaning in Arabic. Then predict the <b>type of word</b> each gap needs <i>before</i> you listen.</p>
+  <p class="note-ar ar">اضغط على البطاقة لرؤية المعنى بالعربية، ثم توقّع نوع الكلمة المطلوبة في كل فراغ قبل الاستماع.</p>
+  <div class="wtabs" id="wtabs"></div>
+  <div id="wbody"></div>
+</section>
+
+<!-- ================= PARTS (filled by JS) ================= -->
+<section class="view" id="v-p1"></section>
+<section class="view" id="v-p2"></section>
+<section class="view" id="v-p3"></section>
+<section class="view" id="v-p4"></section>
+
+<!-- ================= RESULTS ================= -->
+<section class="view" id="v-res">
+  <div id="resBody"></div>
+</section>
+</main>
+
+<div class="dock"><div class="dock-in" id="dock"></div></div>
+
+<footer>
+  IELTS Listening 6 · Healthy Moves · New Batch 202620 · LSC 0316<br>
+  Designed by: <b>Nazila Motahari</b>
+</footer>
+
+<script>
+/* =====================================================================
+   DATA
+   ===================================================================== */
+const PARTS = {
+ 1:{title:"Part 1", sub:"Questions 1–10 · A woman phones a company that copies old photos to digital format", emo:"📸", cls:"pc1",
+    ar:"امرأة تتصل بشركة تحوّل الصور القديمة إلى صيغة رقمية."},
+ 2:{title:"Part 2", sub:"Questions 11–20 · A head teacher tells parents about changes at Minster Park", emo:"🏫", cls:"pc2",
+    ar:"مديرة مدرسة تخبر أولياء الأمور عن التغييرات في المدرسة."},
+ 3:{title:"Part 3", sub:"Questions 21–30 · Luke and Susie plan an assignment on sleep and dreams", emo:"😴", cls:"pc3",
+    ar:"طالبا علم نفس يخططان لواجب عن النوم والأحلام."},
+ 4:{title:"Part 4", sub:"Questions 31–40 · A presentation on the health benefits of dance", emo:"💓", cls:"pc4",
+    ar:"عرض تقديمي عن الفوائد الصحية للرقص."}
+};
+const TWOS=[{a:19,b:20,key:"19-20",part:2,ans:["B","C"]}];
+const TWO=TWOS[0];
+const grpOf=n=>TWOS.find(g=>g.a===n||g.b===n);
+const FOOD_OPTS=["pupils help to plan menus","only vegetarian food","different food every week","daily change in menu"];
+const FOOD_WHY={A:"Pupils make suggestions at <b>Street Life</b>.",B:"Food for pupils who don't eat meat or fish is at <b>Speedy Italian</b>.",C:"Nobody says the food changes <b>every</b> week. (World Adventures plans menus a week at a time, but it changes every day.)",D:"A different country's food each <b>day</b> is at <b>World Adventures</b>."};
+
+const Q = {
+ 1:{p:1,t:"gap",acc:["frame"],key:"frame",limit:1,
+   ev:"“Some of them are in a <mark>frame</mark>. Should I take them out before I send them? — Yes, please. We can't copy them otherwise.”",
+   trap:"“must not be in a ___ or an album” → frame. “an album” is already in the notes."},
+ 2:{p:1,t:"gap",acc:["195","195.00"],key:"195",limit:1,num:true,
+   ev:"“We charge <mark>£195</mark> for 300 to 400 photos for the basic service. — Does that include the disk? — Yes, one disk. But you can get extra ones for <s>£5</s> each.”",
+   trap:"£5 is the price of an <b>extra</b> disk. 360 photos is in the 300–400 group."},
+ 3:{p:1,t:"gap",acc:["payment","payments"],key:"payment",limit:1,
+   ev:"“We'll let you know how much it is, and once we've received the <mark>payment</mark>, we'll send the parcel off to you.”",
+   trap:"“Before the complete order is sent” = “once we've received …”."},
+ 4:{p:1,t:"gap",acc:["grandparents"],key:"Grandparents",limit:1,
+   ev:"“So I could have one called <mark>Grandparents</mark>, for instance?” — “Exactly.”",
+   trap:"“e.g.” in the notes = “for instance”. Plural: grandparent<b>s</b>."},
+ 5:{p:1,t:"gap",acc:["colour","color"],key:"colour / color",limit:1,
+   ev:"“We can sometimes touch up the <mark>colour</mark> a bit or improve the contrast.”",
+   trap:"“contrast” is already in the notes. UK colour / US color: both correct."},
+ 6:{p:1,t:"gap",acc:["hand"],key:"hand",limit:1,
+   ev:"“If any look particularly fragile, we'd do them <mark>by hand</mark>.”",trap:""},
+ 7:{p:1,t:"gap",acc:["background"],key:"background",limit:1,
+   ev:"“So if you want to remove an object from a photo, or maybe alter the <mark>background</mark>, we can do that.”",
+   trap:"“change” = “alter”."},
+ 8:{p:1,t:"gap",acc:["focus"],key:"focus",limit:1,
+   ev:"“I've got a few that aren't properly in <mark>focus</mark>. Can you do anything …? — No, I'm afraid that's one thing we can't do.”",
+   trap:"“not correctly in” = “aren't properly in”."},
+ 9:{p:1,t:"gap",acc:["10 days","ten days"],key:"10 days",limit:1,num:true,
+   ev:"“We aim to get the copying done in <mark>10 days</mark>.”",
+   trap:"“10 days” is fine here: one word and a number."},
+ 10:{p:1,t:"gap",acc:["plastic"],key:"plastic",limit:1,
+   ev:"“If you've got a strong <s>cardboard</s> box, that's best. We've found that <mark>plastic</mark> ones sometimes break in the post.”",
+   trap:"Careful! The notes say “(not ___)”, so you need the box that is <b>not</b> good."},
+ 11:{p:2,t:"mcq",ans:"C",stem:"Dartfield House school used to be",opts:["a tourist information centre.","a private home.","a local council building."],
+   ev:"“It was … intended as his <s>family home</s>, but he died before it was completed. His heir chose to sell it to <mark>the local council, who turned it into offices</mark>. A later plan to convert it into a <s>tourist information centre</s> didn't come about.”",
+   trap:"The home was never finished, and the tourist centre <b>didn't happen</b>."},
+ 12:{p:2,t:"mcq",ans:"B",stem:"What is planned with regard to the lower school?",opts:["All buildings on the main site will be improved.","The lower school site will be used for new homes.","Additional school buildings will be constructed on the lower school site."],
+   ev:"“The lower school will move to new buildings … <s>on the main site</s>. <mark>Developers will construct houses on the existing lower school site</mark>.”",
+   trap:"The <b>new school buildings</b> go on the main site, not the lower school site (C)."},
+ 13:{p:2,t:"mcq",ans:"A",stem:"The catering has been changed because of",opts:["long queuing times.","changes to the school timetable.","dissatisfaction with the menus."],
+   ev:"“There's only one serving point. So <mark>most pupils have to wait a considerable time to be served</mark>.”",
+   trap:"Pupils <b>like</b> the food, so C is the opposite."},
+ 14:{p:2,t:"mcq",ans:"A",stem:"Parents are asked to",opts:["help their children to decide in advance which serving point to use.","make sure their children have enough money for food.","advise their children on healthy food to eat."],
+   ev:"“Discuss with your children each morning <mark>which type of food they want to eat that day</mark>, so they can go straight to the relevant serving point.”",
+   trap:"All the food is healthy already (C), and payment doesn't change (B)."},
+ 15:{p:2,t:"mcq",ans:"C",stem:"What does the speaker say about the existing canteen?",opts:["Food will still be served there.","Only staff will have access to it.","Pupils can take their food into it."],
+   ev:"“We'll still have tables and chairs in there, and <mark>pupils can eat food from the food hall or lunch they've brought from home</mark>.”",
+   trap:"Food will be <b>eaten</b> there, not <b>served</b> there (A)."},
+ 16:{p:2,t:"match",ans:"D",loc:"World Adventures",why:FOOD_WHY,
+   ev:"“This will serve <mark>a different country's cuisine each day</mark>. Maybe Chinese one day and Lebanese the next. The menus will be planned for <s>a week at a time</s>.”",
+   trap:"“planned for a week at a time” is a trap for C. The food changes every <b>day</b>."},
+ 17:{p:2,t:"match",ans:"A",loc:"Street Life",why:FOOD_WHY,
+   ev:"“Street Life is also international … <mark>We'll ask pupils to make suggestions</mark>.”",
+   trap:"“make suggestions” = “help to plan menus”."},
+ 18:{p:2,t:"match",ans:"B",loc:"Speedy Italian",why:FOOD_WHY,
+   ev:"“The Speedy Italian serving point will cater particularly for <mark>the many pupils who don't eat meat or fish</mark>. They can be sure that all the food served there is suitable for them.”",
+   trap:"“don't eat meat or fish” = vegetarian."},
+ 19:{p:2,t:"two",stem:"Which TWO optional after-school lessons are new?",
+   opts:["swimming","piano","acting","cycling","theatre sound and lighting"],
+   ev:"C: “We're going to <mark>start drama classes</mark> in there too.”<br>B: “A former pupil has given a magnificent grand piano … so <mark>a few pupils will be able to learn at the school</mark> instead of going to the local college.”",
+   trap:"Swimming and cycling are already popular. They <b>already teach</b> sound and lighting."},
+ 20:{p:2,t:"twohalf"},
+ 21:{p:3,t:"mcq",ans:"B",stem:"Luke read that one reason why we often forget dreams is that",opts:["our memories cannot cope with too much information.","we might otherwise be confused about what is real.","we do not think they are important."],
+   ev:"“If we remembered everything, <mark>we might get mixed up about what actually happened and what we dreamed</mark>.”",
+   trap:"A is what Susie <b>always assumed</b> before, not what Luke read."},
+ 22:{p:3,t:"mcq",ans:"A",stem:"What do Luke and Susie agree about dreams predicting the future?",opts:["It may just be due to chance.","It only happens with certain types of event.","It happens more often than some people think."],
+   ev:"“For each dream that comes true, we have thousands that don't … — Right. So <mark>it's just a coincidence</mark>, really.”",
+   trap:"“chance” = “coincidence”."},
+ 23:{p:3,t:"mcq",ans:"C",stem:"Susie says that a study on pre-school children having a short nap in the day",opts:["had controversial results.","used faulty research methodology.","failed to reach any clear conclusions."],
+   ev:"“<mark>They didn't really find an answer</mark>. They spent a lot of time working out the most appropriate <s>methodology</s>, but the results didn't seem to show any obvious patterns.”",
+   trap:"They worked hard on the methodology. Nobody says it was faulty (B)."},
+ 24:{p:3,t:"mcq",ans:"C",stem:"In their last assignment, both students had problems with",opts:["statistical analysis.","making an action plan.","self-assessment."],
+   ev:"Susie: “Last time I had problems with the final stage, where we had to <mark>describe and justify how successful we thought we'd been</mark>.” Luke: “I got marked down for <mark>the self-assessment as well</mark>.”",
+   trap:"Only Luke had problems with statistics, and only Susie with the action plan. “as well” shows they <b>both</b> did."},
+ 25:{p:3,t:"gap",acc:["history"],key:"history",limit:1,
+   ev:"“Let's use people from a different department. What about <mark>history</mark>? — Yes … Or <s>literature</s> students? — I don't really know any. Okay, forget that idea.”",
+   trap:"Literature is suggested, then rejected. Psychology is their <b>own</b> department."},
+ 26:{p:3,t:"gap",acc:["paper"],key:"paper",limit:1,
+   ev:"“We could ask them to answer questions <s>online</s>. But in this case <mark>paper</mark> might be better, as they'll be doing it straight after they wake up.”",
+   trap:"Online is suggested first, then changed to paper."},
+ 27:{p:3,t:"gap",acc:["humans","people"],key:"humans / people",limit:1,
+   ev:"“Our experiment involves <mark>humans</mark>, so there are special regulations.”",
+   trap:"Both “humans” and “people” are accepted."},
+ 28:{p:3,t:"gap",acc:["stress"],key:"stress",limit:1,
+   ev:"“… making sure they aren't put under any unnecessary <mark>stress</mark>.”",
+   trap:"“kept to a minimum” = “not … any unnecessary”."},
+ 29:{p:3,t:"gap",acc:["graph"],key:"graph",limit:1,
+   ev:"“Then present our results visually in a <mark>graph</mark>.”",trap:""},
+ 30:{p:3,t:"gap",acc:["evaluate"],key:"evaluate",limit:1,
+   ev:"“And the final thing is to think about our research and <mark>evaluate</mark> it.”",
+   trap:"“___ the research” → you need a verb."},
+ 31:{p:4,t:"gap",acc:["creativity"],key:"creativity",limit:1,
+   ev:"“Those who chose to dance showed <mark>much more creativity</mark> when doing problem-solving tasks.”",
+   trap:"“increases” = “much more”. You need a noun: creativ<b>ity</b>."},
+ 32:{p:4,t:"gap",acc:["therapy"],key:"therapy",limit:1,
+   ev:"“He thinks dance should be prescribed as <mark>therapy</mark> to help people overcome issues such as <s>depression</s>.”",trap:""},
+ 33:{p:4,t:"gap",acc:["fitness"],key:"fitness",limit:1,
+   ev:"“Anyone can have a go, even those whose standard of <mark>fitness</mark> is quite low.”",
+   trap:"“accessible” = “no barriers to participation”."},
+ 34:{p:4,t:"gap",acc:["balance"],key:"balance",limit:1,
+   ev:"“Dancing lowers the risk of <s>falls</s> … by helping people to improve their <mark>balance</mark>.”",
+   trap:"“accidents” = falls. What is better? Their balance."},
+ 35:{p:4,t:"gap",acc:["brain"],key:"brain",limit:1,
+   ev:"“It forces their <mark>brain</mark> to process things more quickly.”",
+   trap:"“make it work faster” = “process things more quickly”."},
+ 36:{p:4,t:"gap",acc:["motivation"],key:"motivation",limit:1,
+   ev:"“Participants report feeling less tired and having greater <mark>motivation</mark> to be more active.”",trap:""},
+ 37:{p:4,t:"gap",acc:["isolation"],key:"isolation",limit:1,
+   ev:"“This helps to develop new relationships and can reduce older people's sense of <mark>isolation</mark>, which is a huge problem in many countries.”",
+   trap:"“lessen” = “reduce”."},
+ 38:{p:4,t:"gap",acc:["calories"],key:"calories",limit:1,
+   ev:"“A class lasting 40 minutes burns about 370 <mark>calories</mark>.”",
+   trap:"“uses up” = “burns”. 370 is a number, but the gap needs a word: calories."},
+ 39:{p:4,t:"gap",acc:["obesity"],key:"obesity",limit:1,
+   ev:"“When women with <mark>obesity</mark> did Zumba three times a week for 16 weeks …”",trap:""},
+ 40:{p:4,t:"gap",acc:["habit"],key:"habit",limit:1,
+   ev:"“The women enjoyed the class so much that they made it a <mark>habit</mark> and continued to attend classes.”",trap:""}
+};
+
+const TYPE_OF = n => {
+  const q=Q[n]; if(q.t==="gap") return (n>=25&&n<=30)?"Flow-chart completion":"Note completion";
+  if(q.t==="two"||q.t==="twohalf") return "Choose TWO letters";
+  if(q.t==="match") return "Matching";
+  return "Multiple choice";
+};
+
+const WARM = {
+ 1:{words:[["digital format","صيغة رقمية","saved on a computer"],["attic","العُلّية","the room under the roof"],["frame","إطار","the border around a picture"],["album","ألبوم صور","a book for keeping photos"],["contrast","التباين","the difference between light and dark"],["fragile","هشّ","easily broken"],["background","الخلفية","the area behind the main thing in a picture"],["in focus","واضح","sharp, not blurry"],["parcel","طرد","a package sent in the post"]],
+    predict:[[1,"Photos must not be in a ___ or an album","noun",["noun","adjective","number"],"“in a ___ or an album” → a thing photos can be kept in."],
+             [2,"The cost for 360 photos is £___","number / price",["number / price","noun","adjective"],"£ → a price."],
+             [6,"Very fragile photos will be scanned by ___","noun",["noun","adjective","number"],"“by ___” → by machine, by hand …"],
+             [9,"Orders are completed within ___","period of time",["period of time","place","adjective"],"“within …” → hours, days, weeks."],
+             [10,"Send the photos in a box (not ___)","material (adjective)",["material (adjective)","number","verb"],"A box made of what? cardboard, plastic, wood …"]]},
+ 2:{words:[["commission","يطلب بناء","to ask someone to build or make something"],["heir","الوريث","the person who gets your property when you die"],["local council","البلدية / المجلس المحلي","the government of a town"],["nucleus","النواة","the centre of something that grows"],["planning permission","تصريح بناء","official permission to build"],["catering","خدمات الطعام","providing food"],["serving point","نقطة تقديم الطعام","a counter where food is served"],["cuisine","مطبخ (أطعمة بلد)","the food of a country"],["cater for","يلبّي احتياجات","to provide what people need"]],
+    predict:[],tip:"<b>Time words are traps!</b> In Question 11, listen for what <b>actually happened</b>: “intended as … but he died”, and “a later plan … didn't come about” mean those things <b>never</b> happened.<br><b>Matching tip:</b> only three of the four comments (A–D) are used."},
+ 3:{words:[["assignment","واجب / مهمّة","a piece of work for your course"],["coincidence","مصادفة","when things happen by chance"],["nap","قيلولة","a short sleep in the day"],["methodology","منهجية","the way research is done"],["self-assessment","التقييم الذاتي","judging your own work"],["self-reporting","الإبلاغ الذاتي","people write their own answers"],["ethical guidelines","إرشادات أخلاقية","rules for doing research in the right way"],["correlation","ارتباط","a link between two things"],["evaluate","يقيّم","to judge how good something is"]],
+    predict:[[25,"Twelve students from the ___ department","noun (a subject)",["noun (a subject)","number","verb"],"“the ___ department” → a subject like history."],
+             [26,"Answers on ___","noun (a material)",["noun (a material)","adjective","verb"],"“answers on …” → screen, paper …"],
+             [27,"Check ethical guidelines for working with ___","plural noun",["plural noun","adjective","place"],"“working with …” → people, children, animals …"],
+             [29,"Calculate the correlation and make a ___","noun",["noun","verb","adjective"],"“make a …” → chart, graph, table."],
+             [30,"___ the research","verb",["verb","noun","adjective"],"It starts the sentence, like an instruction: a verb."]]},
+ 4:{words:[["hormone","هرمون","a chemical made in the body"],["creativity","الإبداع","making new ideas"],["therapy","علاج","treatment to help people"],["fitness","اللياقة","how strong and healthy your body is"],["balance","التوازن","staying steady, not falling"],["well-being","الرفاهية","feeling healthy and happy"],["motivation","الدافع","wanting to do something"],["isolation","العزلة","being alone, without other people"],["habit","عادة","something you do regularly"]],
+    predict:[[31,"dance increases ___","noun",["noun","adjective","verb"],"“increases ___” → a noun."],
+             [33,"accessible for people with low levels of ___","noun",["noun","verb","adjective"],"“low levels of …” → a noun."],
+             [35,"improves ___ function by making it work faster","noun (body part)",["noun (body part)","adjective","verb"],"Which body part can “work faster”?"],
+             [37,"can lessen the feeling of ___","noun (a feeling)",["noun (a feeling)","adjective","verb"],"“the feeling of …” → loneliness, sadness …"],
+             [40,"Zumba became a ___ for the participants","noun",["noun","adjective","verb"],"“became a …” → a singular noun."]]}
+};
+
+const CLIP={1:[87.4,103.5],2:[114.6,136.6],3:[135.9,151.4],4:[209.0,225.7],5:[225.0,245.7],6:[245.0,261.5],7:[260.8,277.8],8:[277.1,294.7],9:[294.0,311.1],10:[310.4,320.6],11:[86.6,121.2],12:[120.5,156.7],13:[156.0,201.1],14:[200.4,233.6],15:[232.9,256.6],16:[304.5,333.3],17:[326.6,352.2],18:[351.5,372.1],19:[371.4,439.5],20:[371.4,439.5],21:[73.8,105.4],22:[104.7,141.1],23:[165.9,190.6],24:[189.9,219.3],25:[282.2,311.4],26:[310.7,335.2],27:[334.5,346.8],28:[346.1,362.2],29:[361.5,385.3],30:[371.9,391.9],31:[143.1,186.3],32:[185.6,207.6],33:[225.4,247.2],34:[246.5,273.3],35:[278.4,316.6],36:[304.3,334.3],37:[333.6,366.7],38:[378.4,409.9],39:[403.3,423.0],40:[422.3,440.8]};
+const DIS={
+ 1:{"album":["repeat","“an album” is already in the notes. What else? A <b>frame</b>."],"box":["trap","The photos are sent in a box. They mustn't be in a <b>frame</b>."],"frames":["plural","“a ___” → singular: frame."]},
+ 2:{"5":["trap","£5 is the price of each <b>extra</b> disk. 360 photos cost <b>£195</b>."],"360":["repeat","360 is the number of photos, already in the notes."],"300":["other","300 to 400 photos cost <b>£195</b>."],"400":["other","300 to 400 photos cost <b>£195</b>."]},
+ 3:{"money":["other","The speaker says “once we've received the <b>payment</b>”."],"photos":["other","They need the <b>payment</b> before they send the order."]},
+ 4:{"family":["other","Her example name is <b>Grandparents</b>."],"grandparent":["plural","She says “Grandparent<b>s</b>” (plural)."]},
+ 5:{"contrast":["repeat","“contrast” is already in the notes. The other is <b>colour</b>."],"brightness":["other","The speaker says “touch up the <b>colour</b>”."],"colours":["plural","“The ___ and contrast” → singular: colour."]},
+ 6:{"machine":["trap","Opposite! Fragile photos are done <b>by hand</b>."],"hands":["plural","The expression is “by <b>hand</b>” (singular)."]},
+ 7:{"object":["repeat","“remove an object” is already in the notes. Or change the <b>background</b>."],"colour":["trap","Colour is part of the normal service. In the special service: the <b>background</b>."]},
+ 8:{"colour":["other","Some photos aren't properly in <b>focus</b>."],"frame":["trap","The frame is from Question 1. Here: not properly in <b>focus</b>."]},
+ 9:{"10":["incomplete","10 what? Write <b>10 days</b>."],"days":["incomplete","How many days? <b>10 days</b>."],"week":["other","The speaker says “in <b>10 days</b>”."]},
+ 10:{"cardboard":["trap","Careful! Cardboard is the <b>best</b> box. The notes say <b>not</b> ___, so the answer is <b>plastic</b>."],"card":["trap","Cardboard is the <b>best</b> box. The one <b>not</b> to use is <b>plastic</b>."]},
+ 25:{"psychology":["trap","Psychology is their <b>own</b> department. They chose a <b>different</b> one: history."],"literature":["trap","Literature is suggested, then rejected: “I don't really know any”."]},
+ 26:{"online":["trap","Online is suggested first, then changed: “in this case <b>paper</b> might be better”."],"computer":["trap","They chose <b>paper</b>, because people will answer when they're half asleep."]},
+ 27:{"students":["other","The speaker says the experiment involves <b>humans</b>."],"children":["other","The speaker says <b>humans</b>."],"human":["plural","“working with ___” → plural: human<b>s</b>."]},
+ 28:{"risk":["repeat","“risk” is already in the notes. The other is <b>stress</b>."],"danger":["other","The speaker says “unnecessary <b>stress</b>”."]},
+ 29:{"chart":["other","Close in meaning, but the speaker says <b>graph</b>."],"table":["other","The speaker says “in a <b>graph</b>”."]},
+ 30:{"evaluation":["form","“___ the research” needs a verb: <b>evaluate</b>."],"analyse":["trap","Analysing comes <b>before</b>. The final step is to <b>evaluate</b> it."],"present":["trap","Presenting the graph comes before. The last step: <b>evaluate</b>."]},
+ 31:{"creative":["form","“increases ___” needs a noun: <b>creativity</b>."],"happiness":["trap","Happiness is from the first study. The York and Sheffield study showed more <b>creativity</b>."],"memory":["other","The dancers showed more <b>creativity</b> in problem-solving."]},
+ 32:{"exercise":["other","He thinks dance should be prescribed as <b>therapy</b>."],"treatment":["other","Close in meaning, but the speaker says <b>therapy</b>."],"depression":["trap","Depression is the problem. Dance is used as <b>therapy</b>."]},
+ 33:{"fit":["form","“low levels of ___” needs a noun: <b>fitness</b>."],"energy":["other","The speaker says “standard of <b>fitness</b>”."]},
+ 34:{"falls":["trap","Falls are the accidents. What improves? <b>balance</b>."],"heart":["trap","The heart is in the line above. Accidents → <b>balance</b>."]},
+ 35:{"heart":["trap","The heart is mentioned earlier. “process things more quickly” → the <b>brain</b>."],"memory":["other","The speaker says it forces their <b>brain</b> to work faster."],"mental":["other","The speaker says <b>brain</b>."]},
+ 36:{"energy":["other","They feel less tired, but the speaker says “greater <b>motivation</b>”."],"motivated":["form","“more ___ to take exercise” needs a noun: <b>motivation</b>."]},
+ 37:{"loneliness":["other","Close in meaning, but the speaker says <b>isolation</b>."],"stress":["trap","Stress was in the first part. Here: <b>isolation</b>."],"isolated":["form","“the feeling of ___” needs a noun: <b>isolation</b>."]},
+ 38:{"370":["trap","370 is the number. The gap is <b>what</b> is used up: <b>calories</b>."],"calorie":["plural","“as many ___” → plural: calorie<b>s</b>."],"energy":["other","The speaker says “burns about 370 <b>calories</b>”."]},
+ 39:{"obese":["form","“suffering from ___” needs a noun: <b>obesity</b>."],"weight":["other","The speaker says “women with <b>obesity</b>”."]},
+ 40:{"routine":["other","Close in meaning, but the speaker says <b>habit</b>."],"hobby":["other","The speaker says “made it a <b>habit</b>”."]}
+};
+
+const WHY={
+ 11:{A:"The plan for a tourist information centre <b>didn't come about</b>.",B:"It was <b>intended</b> as a family home, but he died before it was finished."},
+ 12:{A:"Nothing about improving <b>all</b> buildings on the main site.",C:"The new school buildings will be on the <b>main</b> site, not the lower school site."},
+ 13:{B:"Nothing about the timetable changing.",C:"Opposite: pupils <b>like</b> the food."},
+ 14:{B:"Payment doesn't change: parents top up the card online as before.",C:"All the food is healthy already."},
+ 15:{A:"Food is <b>eaten</b> there, but not <b>served</b> there.",B:"Pupils can use it. Nothing about staff only."},
+ 19:{A:"Swimming is already very popular: there's a waiting list.",D:"Cycling is already a favourite.",E:"They <b>already</b> teach sound and lighting."},
+ 21:{A:"This is what Susie <b>had always assumed</b>, not what Luke read.",C:"Luke says <b>his</b> dreams aren't interesting, but that isn't the reason from the article."},
+ 22:{B:"Nobody mentions certain types of event.",C:"Opposite: most dreams <b>don't</b> come true. We just don't notice those."},
+ 23:{A:"Nothing about controversial results.",B:"They worked hard on the methodology. Nobody says it was faulty."},
+ 24:{A:"Only <b>Luke</b> had problems with statistics.",B:"Only <b>Susie</b> struggled with the action plan."}
+};
+const ETYPE={
+ form:["🔤","Wrong word form","Check the grammar around the gap: does it need -ing, an adjective, or a noun?"],
+ trap:["🪤","Fell for a trap","The speaker mentioned your answer, but changed it or used it for something else. Keep listening after the first possible answer."],
+ incomplete:["🧩","Incomplete answer","Part of the answer is missing. Check the notes: does your answer fit the gap grammatically and make sense?"],
+ repeat:["🔂","Repeated words from the question","Your answer is already printed in the notes. Write only the missing information."],
+ spelling:["✏️","Spelling","In IELTS a spelling mistake is wrong. Practise spelling the key words from the warm-up."],
+ plural:["🔢","Singular / plural","Listen for the final -s and check the grammar around the gap (a / many / were …)."],
+ limit:["📏","Too many words","Read the instruction again (ONE / TWO / THREE words) and cut extra words."],
+ other:["🎯","Missed the answer","Read the questions before you listen and underline key words, so you know what to listen for."],
+ blank:["⬜","No answer","Never leave a gap empty in the exam. A sensible guess may be right."]
+};
+
+function hearBtn(n){return `<button class="small-btn replay" data-clip="${n}" title="Play the part of the recording with the answer">🔁 Hear it again</button>`}
+let clipStop=null;
+function playClip(n){
+  const p=Q[n].p, a=audios[p], c=CLIP[n]; if(!a||!c)return;
+  Object.values(audios).forEach(x=>{if(x!==a)x.pause()});
+  if(curView!=="p"+p) go("p"+p);
+  clipStop=c[1];
+  const start=()=>{a.currentTime=c[0];a.play().catch(()=>toast("Could not play the recording here."))};
+  if(a.readyState>=1) start(); else {a.addEventListener("loadedmetadata",start,{once:true});a.load()}
+  toast("🔁 Playing the answer for Question "+n);
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-clip]");if(b){e.stopPropagation();playClip(+b.dataset.clip)}},true);
+function typeTag(t){const T=ETYPE[t];return T?`<span class="etag et-${t}">${T[0]} ${T[1]}</span>`:""}
+/* =====================================================================
+   STATE
+   ===================================================================== */
+const S = {ans:{}, checked:{1:false,2:false,3:false,4:false}, name:"", predict:{}};
+let curView="home";
+
+/* =====================================================================
+   HELPERS
+   ===================================================================== */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),2200)}
+const NUMW={zero:0,one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19,twenty:20,"twenty two":22,"twentytwo":22,"twenty-two":22,"twenty second":22};
+function norm(s){
+  s=(s||"").toLowerCase().trim();
+  s=s.replace(/[’‘`]/g,"'").replace(/£|€|pounds?|gbp/g," ").replace(/o'clock|o clock|oclock/g,"oclock");
+  s=s.replace(/twenty[- ]second|twenty[- ]two/g,"22").replace(/\beleven\b/g,"11").replace(/\bten\b/g,"10");
+  s=s.replace(/(\d+)(st|nd|rd|th)\b/g,"$1");
+  s=s.replace(/[^a-z0-9.,/ ]/g," ").replace(/(\D)[.,]/g,"$1 ").replace(/[.,](\D|$)/g," $1").replace(/\s+/g," ").trim();
+  return s;
+}
+const STOP=["the","a","an","of","on","in","at","to","for","is","are","and"];
+function lev(a,b){const m=a.length,n=b.length,d=[...Array(m+1)].map((_,i)=>[i,...Array(n).fill(0)]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n]}
+function countWords(raw){const s=norm(raw);if(!s)return 0;return s.split(" ").filter(w=>!/^\d[\d.,/]*$/.test(w)).length}
+
+// returns {st:'ok'|'warn'|'bad'|'empty', msg, type}
+function markGap(n,raw){
+  const q=Q[n]; const v=norm(raw);
+  if(!v) return {st:"empty",type:"blank",msg:`No answer. The answer is <b>${q.key}</b>.`};
+  const accN=q.acc.map(norm);
+  const words=countWords(raw);
+  const over = words>q.limit;
+  if(accN.includes(v)){
+    if(over) return {st:"warn",type:"limit",msg:`Accepted here, but it is over the word limit. In the exam write only: <b>${q.key}</b>`};
+    return {st:"ok",msg:"Correct!"};
+  }
+  if(q.half&&q.half[v]) return {st:"warn",type:"incomplete",msg:q.half[v]};
+  const core=v.split(" ").filter(w=>!STOP.includes(w)&&!(q.ex||[]).includes(w)).join(" ");
+  if(core && accN.map(a=>a.split(" ").filter(w=>!STOP.includes(w)).join(" ")).includes(core))
+    return {st:"warn",type:"limit",msg:`Accepted. In the exam write only: <b>${q.key}</b>, with no extra small words.`};
+  const D=DIS[n]||{};
+  const dk=D[v]?v:(D[core]?core:null);
+  if(dk) return {st:"bad",type:D[dk][0],msg:`The answer is <b>${q.key}</b>.`,why:D[dk][1]};
+  for(const a of accN){
+    if(v+"s"===a||v===a+"s"||v+"es"===a||v===a+"es") return {st:"bad",type:"plural",msg:`The answer is <b>${q.key}</b>.`,why:`Very close! Check singular/plural: you wrote “${esc(raw.trim())}”.`};
+  }
+  for(const a of accN){
+    const d=lev(v,a);
+    if(a.length>=4 && d>0 && d<=2) return {st:"bad",type:"spelling",msg:`The answer is <b>${q.key}</b>.`,why:`Nearly! You wrote “${esc(raw.trim())}”. Check the spelling letter by letter.`};
+  }
+  if(over) return {st:"bad",type:"limit",msg:`The answer is <b>${q.key}</b>.`,why:`Too many words. The limit is ${q.limit===1?"ONE WORD":q.limit===2?"TWO WORDS":"THREE WORDS"}${q.limit<3?" and/or a number":""}.`};
+  return {st:"bad",type:"other",msg:`The answer is <b>${q.key}</b>.`,why:`“${esc(raw.trim())}” is not what the speaker says here. Listen to the line below.`};
+}
+function esc(t){return String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function markQ(n){
+  const q=Q[n];
+  if(q.t==="gap"){const r=markGap(n,S.ans[n]);return {pts:(r.st==="ok"||r.st==="warn")?1:0,...r}}
+  if(q.t==="mcq"||q.t==="match"){const a=S.ans[n];if(!a)return{pts:0,st:"empty",type:"blank",msg:`No answer. The answer is <b>${q.ans}</b>.`};
+    if(a===q.ans)return{pts:1,st:"ok",msg:"Correct!"};
+    const w=(WHY[n]||{})[a]||(q.t==="match"&&q.why?q.why[a]:"")||(q.t==="match"?`Listen again to what is said about <b>${q.loc}</b>.`:"");
+    return{pts:0,st:"bad",type:"trap",msg:`The answer is <b>${q.ans}</b>.`,why:w?`<b>Why not ${a}?</b> ${w}`:""}}
+  if(q.t==="two"||q.t==="twohalf"){
+    const TWO=grpOf(n); const sel=S.ans[TWO.key]||[]; const hits=sel.filter(x=>TWO.ans.includes(x)).length;
+    const pts = n===TWO.a ? (hits>=1?1:0) : (hits>=2?1:0);
+    if(!sel.length) return {pts:0,st:"empty",type:"blank",msg:"No answer."};
+    if(pts) return {pts,st:"ok",msg:"Correct!"};
+    return {pts,st:"bad",type:sel.length<2&&n===TWO.b?"blank":"trap",msg:`The answers are <b>${TWO.ans[0]}</b> and <b>${TWO.ans[1]}</b> (in any order).`};
+  }
+}
+
+/* =====================================================================
+   BUILD PART VIEWS
+   ===================================================================== */
+function gapHTML(n,w){return `<span class="qn">${n}</span><input class="gap" data-q="${n}" id="g${n}" autocomplete="off" spellcheck="false" style="width:${w||190}px" aria-label="Question ${n}">`}
+function fbHTML(n){return `<div class="fb" id="fb${n}"></div>`}
+
+function buildP1(){return `
+ <div class="qblock">
+  <h3>Questions 1–10</h3>
+  <p class="instr">Complete the notes below. Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.</p>
+  <p class="note-ar ar">أكمل الملاحظات. اكتب كلمة واحدة و/أو رقماً لكل إجابة.</p>
+  <div class="notes"><h4>Copying photos to digital format</h4>
+   <div class="nl"><b>Name of company:</b> Picturerep</div>
+   <div class="nl" style="margin-top:12px"><b>Requirements</b></div>
+   <div class="nl sub">• Maximum size of photos is 30 cm, minimum size 4 cm.</div>
+   <div class="nl sub">• Photos must not be in a ${gapHTML(1,140)} or an album.</div>${fbHTML(1)}
+   <div class="nl" style="margin-top:12px"><b>Cost</b></div>
+   <div class="nl sub">• The cost for 360 photos is £ ${gapHTML(2,110)} (including one disk).</div>${fbHTML(2)}
+   <div class="nl sub">• Before the complete order is sent, ${gapHTML(3,150)} is required.</div>${fbHTML(3)}
+   <div class="nl" style="margin-top:12px"><b>Services included in the price</b></div>
+   <div class="nl sub">• Photos can be placed in a folder, e.g. with the name ${gapHTML(4,170)}.</div>${fbHTML(4)}
+   <div class="nl sub">• The ${gapHTML(5,140)} and contrast can be improved if necessary.</div>${fbHTML(5)}
+   <div class="nl sub">• Photos which are very fragile will be scanned by ${gapHTML(6,130)}.</div>${fbHTML(6)}
+   <div class="nl" style="margin-top:12px"><b>Special restore service (costs extra)</b></div>
+   <div class="nl sub">• It may be possible to remove an object from a photo, or change the ${gapHTML(7,160)}.</div>${fbHTML(7)}
+   <div class="nl sub">• A photo which is not correctly in ${gapHTML(8,130)} cannot be fixed.</div>${fbHTML(8)}
+   <div class="nl" style="margin-top:12px"><b>Other information</b></div>
+   <div class="nl sub">• Orders are completed within ${gapHTML(9,130)}.</div>${fbHTML(9)}
+   <div class="nl sub">• Send the photos in a box (not ${gapHTML(10,130)}).</div>${fbHTML(10)}
+  </div>
+ </div>`}
+
+function matchRows(nums,letters){return nums.map(n=>`<div class="mrow"><span class="qn">${n}</span><span class="loc">${Q[n].loc}</span>
+  <select class="msel" id="s${n}" data-q="${n}" aria-label="Question ${n}"><option value="">–</option>${letters.map(L=>`<option value="${L}">${L}</option>`).join("")}</select>${fbHTML(n)}</div>`).join("")}
+
+function buildP2(){return `
+ <div class="qblock">
+  <h3>Questions 11–15</h3>
+  <p class="instr">Choose the correct letter, <b>A, B or C</b>.</p>
+  <p class="note-ar ar">اختر الحرف الصحيح.</p>
+  <h4 style="text-align:center;margin:6px 0;color:var(--navy)">Minster Park</h4>
+  ${mcqHTML(11)}${mcqHTML(12)}${mcqHTML(13)}${mcqHTML(14)}${mcqHTML(15)}
+ </div>
+ <div class="qblock">
+  <h3>Questions 16–18</h3>
+  <p class="instr">What comment does the speaker make about each of the following serving points in the Food Hall? Choose <b>THREE</b> answers from the box and write the correct letter, <b>A–D</b>, next to Questions 16–18.</p>
+  <p class="note-ar ar">ما التعليق عن كل نقطة تقديم طعام؟ اختر ثلاثة أحرف. هناك خيار واحد لن تستخدمه.</p>
+  <div class="box"><h4>Comments</h4>${FOOD_OPTS.map((o,i)=>`<div><b>${"ABCD"[i]}</b>${o}</div>`).join("")}</div>
+  <h4 style="text-align:center;margin:6px 0;color:var(--navy)">Food available at serving points in Food Hall</h4>
+  ${matchRows([16,17,18],[..."ABCD"])}
+ </div>
+ <div class="qblock">
+  <h3>Questions 19 and 20</h3>
+  <p class="instr">Choose <b>TWO</b> letters, <b>A–E</b>.</p>
+  <p class="note-ar ar">اختر حرفين اثنين فقط.</p>
+  ${twoHTML(0)}
+ </div>`}
+
+function buildP3(){const box=(inner)=>`<div class="fstep">${inner}</div><div class="farrow">↓</div>`;return `
+ <div class="qblock">
+  <h3>Questions 21–24</h3>
+  <p class="instr">Choose the correct letter, <b>A, B or C</b>.</p>
+  <p class="note-ar ar">اختر الحرف الصحيح. انتبه: من يقول ماذا؟ لوك أم سوزي؟</p>
+  <h4 style="text-align:center;margin:6px 0;color:var(--navy)">Assignment on sleep and dreams</h4>
+  ${mcqHTML(21)}${mcqHTML(22)}${mcqHTML(23)}${mcqHTML(24)}
+ </div>
+ <div class="qblock">
+  <h3>Questions 25–30</h3>
+  <p class="instr">Complete the flow chart below. Write <b>ONE WORD ONLY</b> for each answer.</p>
+  <p class="note-ar ar">أكمل المخطط الانسيابي. اكتب كلمة واحدة فقط لكل إجابة.</p>
+  <div class="flow"><h4>Assignment plan</h4>
+   ${box(`<b>Decide on research question:</b><br>Is there a relationship between hours of sleep and number of dreams?`)}
+   ${box(`<b>Decide on sample:</b><br>Twelve students from the ${gapHTML(25,150)} department${fbHTML(25)}`)}
+   ${box(`<b>Decide on methodology:</b><br>Self-reporting`)}
+   ${box(`<b>Decide on procedure:</b><br>Answers on ${gapHTML(26,140)}${fbHTML(26)}`)}
+   ${box(`Check ethical guidelines for working with ${gapHTML(27,140)}${fbHTML(27)}<br>Ensure that risk is assessed and ${gapHTML(28,140)} is kept to a minimum${fbHTML(28)}`)}
+   ${box(`<b>Analyse the results</b><br>Calculate the correlation and make a ${gapHTML(29,140)}${fbHTML(29)}`)}
+   <div class="fstep">${gapHTML(30,150)} the research${fbHTML(30)}</div>
+  </div>
+ </div>`}
+
+function buildP4(){return `
+ <div class="qblock">
+  <h3>Questions 31–40</h3>
+  <p class="instr">Complete the notes below. Write <b>ONE WORD ONLY</b> for each answer.</p>
+  <p class="note-ar ar">أكمل الملاحظات. اكتب كلمة واحدة فقط لكل إجابة.</p>
+  <div class="notes"><h4>Health benefits of dance</h4>
+   <div class="nl"><b>Recent findings:</b></div>
+   <div class="nl sub">• All forms of dance produce various hormones associated with feelings of happiness.</div>
+   <div class="nl sub">• Dancing with others has a more positive impact than dancing alone.</div>
+   <div class="nl sub">• An experiment on university students suggested that dance increases ${gapHTML(31,160)}.</div>${fbHTML(31)}
+   <div class="nl sub">• For those with mental illness, dance could be used as a form of ${gapHTML(32,150)}.</div>${fbHTML(32)}
+   <div class="nl" style="margin-top:12px"><b>Benefits of dance for older people:</b></div>
+   <div class="nl sub">• accessible for people with low levels of ${gapHTML(33,150)}</div>${fbHTML(33)}
+   <div class="nl sub">• reduces the risk of heart disease</div>
+   <div class="nl sub">• better ${gapHTML(34,140)} reduces the risk of accidents</div>${fbHTML(34)}
+   <div class="nl sub">• improves ${gapHTML(35,140)} function by making it work faster</div>${fbHTML(35)}
+   <div class="nl sub">• improves participants' general well-being</div>
+   <div class="nl sub">• gives people more ${gapHTML(36,160)} to take exercise</div>${fbHTML(36)}
+   <div class="nl sub">• can lessen the feeling of ${gapHTML(37,150)}, very common in older people</div>${fbHTML(37)}
+   <div class="nl" style="margin-top:12px"><b>Benefits of Zumba:</b></div>
+   <div class="nl sub">• A study at the University of Wisconsin showed that doing Zumba for 40 minutes uses up as many ${gapHTML(38,150)} as other quite intense forms of exercise.</div>${fbHTML(38)}
+   <div class="nl sub">• The American Journal of Health Behavior study showed that:</div>
+   <div class="nl sub" style="padding-left:44px">– women suffering from ${gapHTML(39,150)} benefited from doing Zumba.</div>${fbHTML(39)}
+   <div class="nl sub" style="padding-left:44px">– Zumba became a ${gapHTML(40,140)} for the participants.</div>${fbHTML(40)}
+  </div>
+ </div>`}
+
+function mcqHTML(n){const q=Q[n];return `<div class="mcq" id="m${n}"><div class="stem"><span class="qn">${n}</span><span>${q.stem}</span></div>
+ ${q.opts.map((o,i)=>{const L="ABC"[i];return `<label class="opt" data-q="${n}" data-l="${L}"><input type="radio" name="q${n}" value="${L}"><span class="L">${L}</span><span>${o}</span></label>`}).join("")}
+ ${fbHTML(n)}</div>`}
+function twoHTML(gi){const G=TWOS[gi],q=Q[G.a];return `<div class="mcq" id="m${G.a}"><div class="stem"><span class="qn">${G.a}–${G.b}</span><span>${q.stem}</span></div>
+ ${q.opts.map((o,i)=>{const L="ABCDE"[i];return `<label class="opt" data-two="${gi}" data-l="${L}"><input type="checkbox" value="${L}"><span class="L">${L}</span><span>${o}</span></label>`}).join("")}
+ ${fbHTML(G.a)}</div>`}
+
+function playerHTML(p){return `<div class="player" id="pl${p}">
+  <button class="play" id="play${p}" aria-label="Play Part ${p}">▶</button>
+  <div class="eq" id="eq${p}"><b></b><b></b><b></b><b></b><b></b></div>
+  <div class="track"><div class="bar" id="bar${p}"><i id="fill${p}"></i></div><div class="time"><span id="cur${p}">0:00</span><span id="dur${p}">–:––</span></div></div>
+  <button class="small-btn" id="back${p}" title="Back 5 seconds">⏪ 5s</button>
+  <select class="speed" id="spd${p}" title="Speed"><option value="1">1×</option><option value="0.9">0.9×</option><option value="0.8">0.8×</option></select>
+  <div class="aerr" id="aerr${p}">⚠️ The recording could not be found. Make sure <code>audio/part${p}.mp3</code> is uploaded with this page, or choose the file here: <input type="file" accept="audio/*" id="afile${p}"></div>
+ </div>`}
+
+function buildParts(){
+  const builders={1:buildP1,2:buildP2,3:buildP3,4:buildP4};
+  for(const p of [1,2,3,4]){
+    const P=PARTS[p];
+    $("#v-p"+p).innerHTML=`
+     <div class="phead ${P.cls}"><h2>${P.title}</h2><p>${P.sub}</p><p class="note-ar ar">${P.ar}</p><div class="emo">${P.emo}</div></div>
+     ${playerHTML(p)}
+     <div class="tipbox">🎧 Like the real test, try to listen <b>once only</b>. Read the questions first. When the recording stops for a pause, use the time to read ahead.</div>
+     ${builders[p]()}
+     <div class="checkrow">
+       <button class="btn coral" data-check="${p}">✅ Check Part ${p}</button>
+       <button class="btn white" data-reset="${p}">↺ Try again</button>
+       ${p<4?`<button class="btn aqua" data-go="p${p+1}">Next: Part ${p+1} →</button>`:`<button class="btn sun" data-finish="1">🏁 Finish &amp; see my results</button>`}
+       <span class="pscore" id="ps${p}"></span>
+     </div>`;
+  }
+}
+
+/* =====================================================================
+   AUDIO
+   ===================================================================== */
+const audios={};
+function fmt(t){if(!isFinite(t))return"–:––";t=Math.floor(t);return Math.floor(t/60)+":"+String(t%60).padStart(2,"0")}
+function setupAudio(p){
+  const a=new Audio(); a.preload="metadata"; audios[p]=a;
+  const srcs=[`audio/part${p}.mp3`,`part${p}.mp3`]; let si=0;
+  const err=()=>{si++; if(si<srcs.length){a.src=srcs[si];a.load()} else {$("#aerr"+p).style.display="block"}};
+  a.addEventListener("error",err); a.src=srcs[0];
+  const btn=$("#play"+p);
+  btn.onclick=()=>{ clipStop=null; if(a.paused){Object.values(audios).forEach(x=>{if(x!==a)x.pause()});a.play().catch(()=>$("#aerr"+p).style.display="block")} else a.pause() };
+  a.addEventListener("play",()=>{btn.textContent="❚❚";btn.classList.add("playing");$("#eq"+p).classList.add("on")});
+  a.addEventListener("pause",()=>{btn.textContent="▶";btn.classList.remove("playing");$("#eq"+p).classList.remove("on")});
+  a.addEventListener("loadedmetadata",()=>$("#dur"+p).textContent=fmt(a.duration));
+  a.addEventListener("timeupdate",()=>{if(clipStop!==null&&a.currentTime>=clipStop){a.pause();clipStop=null}$("#cur"+p).textContent=fmt(a.currentTime);$("#fill"+p).style.width=(a.currentTime/a.duration*100||0)+"%"});
+  a.addEventListener("ended",()=>{toast("Part "+p+" recording finished. Check your answers!")});
+  $("#bar"+p).onclick=e=>{const r=e.currentTarget.getBoundingClientRect();if(a.duration)a.currentTime=(e.clientX-r.left)/r.width*a.duration};
+  $("#back"+p).onclick=()=>{a.currentTime=Math.max(0,a.currentTime-5)};
+  $("#spd"+p).onchange=e=>{a.playbackRate=+e.target.value};
+  $("#afile"+p).onchange=e=>{const f=e.target.files[0];if(f){a.src=URL.createObjectURL(f);$("#aerr"+p).style.display="none";toast("Recording loaded ✔")}};
+}
+
+/* =====================================================================
+   WARM-UP
+   ===================================================================== */
+let wPart=1;
+function buildWarm(){
+  $("#wtabs").innerHTML=[1,2,3,4].map(p=>`<button data-w="${p}" class="${p===wPart?"on":""}">${PARTS[p].emo} Part ${p}</button>`).join("");
+  const W=WARM[wPart];
+  let h=`<div class="words">${W.words.map(w=>`<div class="word"><div class="in"><div class="f"><b>${w[0]}</b><span>tap to flip ↻</span></div><div class="b"><span class="ar">${w[1]}</span><small>${w[2]}</small></div></div></div>`).join("")}</div>`;
+  if(W.tip) h+=`<div class="tipbox" style="margin-top:18px">${W.tip}</div>`;
+  if(W.predict.length){
+    h+=`<div class="predict card"><h3 style="margin-top:0">🔮 Predict the answer type</h3><p style="margin-top:0">Read the gap. What kind of word is missing?</p>`;
+    W.predict.forEach(([n,txt,right,choices,why])=>{
+      const k="p"+n, done=S.predict[k];
+      h+=`<div class="pq ${done?"done":""}" data-k="${k}"><span class="n">${n}</span><span class="txt">${txt}</span><span class="chips">${choices.map(c=>`<button class="chip ${done&&c===right?"right":""}" data-right="${c===right?1:0}">${c}</button>`).join("")}</span><div class="why">💡 ${why}</div></div>`});
+    h+=`</div>`;
+  }
+  h+=`<div class="checkrow" style="margin-top:16px"><button class="btn coral" data-go="p${wPart}">🎧 Go to Part ${wPart}</button>${wPart<4?`<button class="btn white" data-wnext="${wPart+1}">Next warm-up: Part ${wPart+1} →</button>`:""}</div>`;
+  $("#wbody").innerHTML=h;
+}
+document.addEventListener("click",e=>{
+  const w=e.target.closest(".word"); if(w){w.classList.toggle("flip");return}
+  const t=e.target.closest("[data-w]"); if(t){wPart=+t.dataset.w;buildWarm();return}
+  const wn=e.target.closest("[data-wnext]"); if(wn){wPart=+wn.dataset.wnext;buildWarm();window.scrollTo({top:0});return}
+  const c=e.target.closest(".chip"); if(c){
+    const row=c.closest(".pq"); if(row.classList.contains("done"))return;
+    if(c.dataset.right==="1"){c.classList.add("right");row.classList.add("done");S.predict[row.dataset.k]=1;burst(e.clientX,e.clientY,18)}
+    else{c.classList.add("wrong");setTimeout(()=>c.classList.remove("wrong"),500)}
+  }
+});
+
+/* =====================================================================
+   INPUT HANDLING
+   ===================================================================== */
+function bindInputs(){
+  $$(".gap").forEach(g=>{g.addEventListener("input",()=>{S.ans[g.dataset.q]=g.value;g.classList.remove("ok","bad","warn");updateDock()})});
+  $$(".msel").forEach(m=>{m.addEventListener("change",()=>{S.ans[m.dataset.q]=m.value;m.classList.remove("ok","bad");updateDock()})});
+  $$(".opt[data-q]").forEach(o=>o.addEventListener("click",ev=>{
+    ev.preventDefault(); const n=o.dataset.q; if(S.checked[Q[n].p])return;
+    S.ans[n]=o.dataset.l; renderMCQ(n); updateDock();
+  }));
+  $$(".opt[data-two]").forEach(o=>o.addEventListener("click",ev=>{
+    ev.preventDefault(); const TWO=TWOS[+o.dataset.two]; if(S.checked[TWO.part])return;
+    let sel=S.ans[TWO.key]||[]; const L=o.dataset.l;
+    if(sel.includes(L)) sel=sel.filter(x=>x!==L);
+    else { if(sel.length>=2){toast("Choose only TWO letters. Untick one first.");return} sel=[...sel,L] }
+    S.ans[TWO.key]=sel; renderTwo(); updateDock();
+  }));
+}
+function renderMCQ(n){$$(`.opt[data-q="${n}"]`).forEach(o=>{const on=S.ans[n]===o.dataset.l;o.classList.toggle("sel",on);o.querySelector("input").checked=on})}
+function renderTwo(){$$(".opt[data-two]").forEach(o=>{const sel=S.ans[TWOS[+o.dataset.two].key]||[];const on=sel.includes(o.dataset.l);o.classList.toggle("sel",on);o.querySelector("input").checked=on})}
+function fillInputs(){
+  for(const n in Q){const q=Q[n];
+    if(q.t==="gap"){const g=$("#g"+n);if(g)g.value=S.ans[n]||""}
+    else if(q.t==="match"){const m=$("#s"+n);if(m)m.value=S.ans[n]||""}
+    else if(q.t==="mcq")renderMCQ(n);
+  }
+  renderTwo();
+}
+
+/* =====================================================================
+   CHECKING
+   ===================================================================== */
+const PARTQ={1:[1,2,3,4,5,6,7,8,9,10],2:[11,12,13,14,15,16,17,18,19,20],3:[21,22,23,24,25,26,27,28,29,30],4:[31,32,33,34,35,36,37,38,39,40]};
+function fbBody(n,r,q){
+  const ok=r.st==="ok";
+  return `<div class="msg">${ok?"✅":r.st==="warn"?"🟠":"❌"} ${r.msg} ${!ok&&r.type?typeTag(r.type):""}</div>
+   ${r.why?`<div class="whynot">${r.why}</div>`:""}
+   <div class="ev">🎧 ${q.ev}</div>${q.trap&&!ok?`<div class="trap">⚠️ ${q.trap}</div>`:""}
+   ${!ok?`<div class="fbtools">${hearBtn(n)}</div>`:`<div class="fbtools">${hearBtn(n)}</div>`}`;
+}
+function checkPart(p,quiet){
+  S.checked[p]=true; let sc=0;
+  PARTQ[p].forEach(n=>{
+    const q=Q[n], r=markQ(n); sc+=r.pts;
+    if(q.t==="twohalf") return;
+    const fb=$("#fb"+n);
+    if(q.t==="gap"){
+      const g=$("#g"+n); g.classList.remove("ok","bad","warn"); g.classList.add(r.st==="empty"?"bad":r.st);
+      fb.className="fb show "+(r.st==="ok"?"okf":r.st==="warn"?"warnf":"badf"); fb.innerHTML=fbBody(n,r,q);
+    } else if(q.t==="match"){
+      const m=$("#s"+n); m.classList.remove("ok","bad"); m.classList.add(r.pts?"ok":"bad");
+      fb.className="fb show "+(r.pts?"okf":"badf"); fb.innerHTML=fbBody(n,r,q);
+    } else if(q.t==="mcq"){
+      $$(`.opt[data-q="${n}"]`).forEach(o=>{o.classList.remove("right","wrongsel");if(o.dataset.l===q.ans)o.classList.add("right");else if(S.ans[n]===o.dataset.l)o.classList.add("wrongsel")});
+      fb.className="fb show "+(r.st==="ok"?"okf":"badf"); fb.innerHTML=fbBody(n,r,q);
+    } else if(q.t==="two"){
+      const TWO=grpOf(n); const sel=S.ans[TWO.key]||[];
+      $$(`.opt[data-two="${TWOS.indexOf(TWO)}"]`).forEach(o=>{o.classList.remove("right","wrongsel");if(TWO.ans.includes(o.dataset.l))o.classList.add("right");else if(sel.includes(o.dataset.l))o.classList.add("wrongsel")});
+      const got=(markQ(TWO.a).pts+markQ(TWO.b).pts);
+      const wrongSel=sel.filter(x=>!TWO.ans.includes(x));
+      fb.className="fb show "+(got===2?"okf":got===1?"warnf":"badf");
+      fb.innerHTML=`<div class="msg">${got===2?"✅ Both correct! 2/2":got===1?"🟠 One correct: 1/2":"❌ 0/2"}. The answers are <b>${TWO.ans[0]}</b> and <b>${TWO.ans[1]}</b> (in any order). ${got<2?typeTag(sel.length<2?"blank":"trap"):""}</div>
+       ${wrongSel.map(L=>`<div class="whynot"><b>Why not ${L}?</b> ${WHY[TWO.a][L]}</div>`).join("")}${sel.length<2?`<div class="whynot">You chose ${sel.length} letter${sel.length===1?"":"s"}. Always choose <b>two</b>.</div>`:""}
+       <div class="ev">🎧 ${q.ev}</div>${got<2?`<div class="trap">⚠️ ${q.trap}</div>`:""}<div class="fbtools">${hearBtn(TWO.a)}</div>`;
+    }
+  });
+  $("#ps"+p).textContent=`Part ${p}: ${sc} / 10`;
+  updateDock(); updateNav();
+  if(!quiet){toast(`Part ${p}: ${sc}/10 ${sc>=8?"🌟 Excellent!":sc>=6?"👍 Good work!":"💪 Keep going!"}`); if(sc>=8) confetti(80);}
+  return sc;
+}
+function resetPart(p){
+  S.checked[p]=false;
+  PARTQ[p].forEach(n=>{delete S.ans[n]; if(Q[n].t==="gap"){const g=$("#g"+n);g.value="";g.classList.remove("ok","bad","warn")} const fb=$("#fb"+n);if(fb){fb.className="fb";fb.innerHTML=""}});
+  TWOS.forEach(g=>{if(p===g.part)delete S.ans[g.key]});
+  $$(`#v-p${p} .msel`).forEach(m=>{m.value="";m.classList.remove("ok","bad")});
+  $$(`#v-p${p} .opt`).forEach(o=>o.classList.remove("right","wrongsel","sel"));
+  fillInputs(); $("#ps"+p).textContent=""; updateDock(); updateNav();
+  const a=audios[p]; if(a){a.pause();a.currentTime=0}
+  toast("Part "+p+" cleared. Try again!");
+}
+
+/* =====================================================================
+   DOCK / NAV / PROGRESS
+   ===================================================================== */
+function answered(n){const q=Q[n];if(q.t==="gap")return !!norm(S.ans[n]);if(q.t==="mcq"||q.t==="match")return !!S.ans[n];const TWO=grpOf(n);const s=S.ans[TWO.key]||[];return n===TWO.a?s.length>=1:s.length>=2}
+function updateDock(){
+  let h="",cnt=0;
+  for(let n=1;n<=40;n++){
+    let cls=""; if(answered(n)){cls="ans";cnt++}
+    if(S.checked[Q[n].p]){const r=markQ(n);cls=r.st==="ok"?"ok":r.st==="warn"?"warn":"bad"}
+    h+=`<button class="d ${cls}" data-jump="${n}">${n}</button>`; if(n%10===0&&n<40)h+=`<span class="sep"></span>`;
+  }
+  h+=`<span class="cnt">${cnt}/40 answered</span>`;
+  $("#dock").innerHTML=h; $("#progBar").style.width=(cnt/40*100)+"%";
+}
+function updateNav(){$$("#nav button").forEach(b=>{const v=b.dataset.v;const m=/^p(\d)$/.exec(v);b.innerHTML=b.textContent.replace(" ✓","")+(m&&S.checked[m[1]]?' <span class="tick">✓</span>':"")})}
+function go(v){
+  curView=v; $$(".view").forEach(x=>x.classList.remove("on")); $("#v-"+v).classList.add("on");
+  $$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+  if(v==="res") renderResults(); if(v==="warm") buildWarm();
+  Object.entries(audios).forEach(([p,a])=>{if("p"+p!==v)a.pause()});
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-go]"); if(g){go(g.dataset.go);return}
+  const n=e.target.closest("#nav button"); if(n){go(n.dataset.v);return}
+  const c=e.target.closest("[data-check]"); if(c){checkPart(+c.dataset.check);return}
+  const r=e.target.closest("[data-reset]"); if(r){resetPart(+r.dataset.reset);return}
+  const f=e.target.closest("[data-finish]"); if(f){finishAll();return}
+  const j=e.target.closest("[data-jump]"); if(j){const q=+j.dataset.jump;go("p"+Q[q].p);setTimeout(()=>{const el=$("#g"+q)||$("#s"+q)||$("#m"+(grpOf(q)&&grpOf(q).b===q?grpOf(q).a:q));if(el){el.scrollIntoView({behavior:"smooth",block:"center"});if(el.focus&&el.classList.contains("gap"))el.focus({preventScroll:true})}},350);return}
+});
+
+/* =====================================================================
+   RESULTS
+   ===================================================================== */
+const BANDS=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[10,4],[8,3.5],[6,3],[4,2.5],[2,2],[1,1],[0,0]];
+const bandOf=s=>BANDS.find(b=>s>=b[0])[1];
+function finishAll(){
+  const missing=[];for(let n=1;n<=40;n++)if(!answered(n))missing.push(n);
+  if(missing.length && !finishAll.warned){finishAll.warned=true;toast(`${missing.length} question(s) still empty (${missing.slice(0,6).join(", ")}${missing.length>6?"…":""}). Press Finish again to continue.`);setTimeout(()=>finishAll.warned=false,8000);return}
+  [1,2,3,4].forEach(p=>checkPart(p,true)); go("res");
+}
+function renderResults(){
+  const allChecked=[1,2,3,4].every(p=>S.checked[p]);
+  if(!allChecked){
+    const done=[1,2,3,4].filter(p=>S.checked[p]);
+    $("#resBody").innerHTML=`<div class="sec-title"><div class="ico">📊</div><h2>Results</h2></div>
+     <div class="card"><p style="font-size:20px">Your results appear when all four parts are checked.</p>
+     <p>Checked so far: ${done.length?done.map(p=>"Part "+p).join(", "):"none"}.</p>
+     <div class="checkrow"><button class="btn sun" data-finish="1">🏁 Check everything now</button><button class="btn white" data-go="p${[1,2,3,4].find(p=>!S.checked[p])}">Continue the test</button></div></div>`;
+    return;
+  }
+  let total=0; const perPart={},perType={};
+  for(let n=1;n<=40;n++){const r=markQ(n);total+=r.pts;const p=Q[n].p;perPart[p]=(perPart[p]||0)+r.pts;const t=TYPE_OF(n);perType[t]=perType[t]||[0,0];perType[t][0]+=r.pts;perType[t][1]++}
+  const band=bandOf(total), pct=total/40*100;
+  const colors=["#ff1f8e","#00a89b","#5b2a86","#ff8a00"];
+  const wrong=[];for(let n=1;n<=40;n++){const r=markQ(n);if(!r.pts)wrong.push(n)}
+  const weakT=Object.entries(perType).map(([k,v])=>[k,v[0]/v[1]]).sort((a,b)=>a[1]-b[1]);
+  const tips={
+   "Table completion":"Read the column headings: they tell you what kind of word each gap needs.",
+   "Flow-chart completion":"Follow the steps in order. Each box is one stage of the plan, and the answers come in the same order as the recording.",
+   "Matching":"Read all the options first. The questions come in the same order as the recording, and some options are not used.",
+   "Note completion":"Read the notes before you listen and predict the word type. Listen for synonyms of the words around each gap.",
+   "Multiple choice":"Underline key words in each question. Watch for traps: speakers often mention a wrong option first, then correct it.",
+   "Choose TWO letters":"Cross out each option as you hear it rejected. The correct two often use different words from the recording."};
+  $("#resBody").innerHTML=`
+   <div class="sec-title"><div class="ico">📊</div><h2>Your results</h2></div>
+   <div class="card"><div class="scorebig">
+     <div class="ring" style="background:conic-gradient(var(--coral) 0 ${pct*0.5}%,var(--sun) ${pct*0.5}% ${pct}%,#ffe3f0 ${pct}% 100%)"><div class="c"><div><b>${total}</b><br><span>out of 40</span></div></div></div>
+     <div><div style="font-weight:800;color:#6a4d63">Estimated band</div><div class="band">${band}</div>
+       <div style="font-size:18px;font-weight:700;margin-top:6px">${band>=7?"🌟 Outstanding listening!":band>=6?"🎉 You reached your Band 6 target!":band>=5.5?"👏 Very close to Band 6. Keep going!":"💪 Good effort. Review the traps below and try again."}</div>
+       <div style="margin-top:8px">${total>=23?'<span class="badge">💓 Band 6 Star</span>':""}${perPart[4]>=8?'<span class="badge">🎶 Lecture Master</span>':""}${perPart[1]===10?'<span class="badge">📸 Perfect Part 1</span>':""}${perType["Matching"][0]>=10?'<span class="badge">🎯 Match Master</span>':""}</div>
+     </div>
+   </div></div>
+   <div class="grid g2" style="margin-top:16px">
+     <div class="card bars"><h3 style="margin-top:0">By part</h3>
+       ${[1,2,3,4].map((p,i)=>`<div class="row"><span>${PARTS[p].emo} Part ${p}</span><div class="track2"><i style="width:${perPart[p]*10}%;background:${colors[i]}"></i></div><em>${perPart[p]}/10</em></div>`).join("")}
+     </div>
+     <div class="card bars"><h3 style="margin-top:0">By question type</h3>
+       ${Object.entries(perType).map(([k,v],i)=>`<div class="row"><span>${k}</span><div class="track2"><i style="width:${v[0]/v[1]*100}%;background:${colors[(i+1)%4]}"></i></div><em>${v[0]}/${v[1]}</em></div>`).join("")}
+     </div>
+   </div>
+   ${(()=>{const cnt={};for(let n=1;n<=40;n++){const r=markQ(n);if(r.pts)continue;const t=r.type||"other";cnt[t]=(cnt[t]||0)+1}
+     const ent=Object.entries(cnt).filter(e=>e[1]>0).sort((x,y)=>y[1]-x[1]);if(!ent.length)return "";
+     const mx=ent[0][1];const top=ent[0][0];
+     const parts=ent.map(([k,v])=>`${v} ${ETYPE[k][1].toLowerCase()}`);
+     return `<div class="card bars prof" style="margin-top:16px"><h3 style="margin-top:0">🔍 Your mistake profile</h3>
+      <p style="margin-top:0">You lost marks on: ${parts.join(" · ")}.</p>
+      ${ent.map(([k,v])=>`<div class="row"><span>${ETYPE[k][0]} ${ETYPE[k][1]}</span><div class="track2"><i style="width:${v/mx*100}%;background:${k==="trap"?"#ff1f8e":k==="spelling"?"#f59e0b":k==="blank"?"#94a3b8":"#0ea5e9"}"></i></div><em>${v}</em></div>`).join("")}
+      <div class="tipbox" style="margin-bottom:0"><b>${ETYPE[top][0]} Biggest problem: ${ETYPE[top][1]}.</b> ${ETYPE[top][2]}</div>
+      <p class="note-ar ar">${({trap:"انتبه للفخاخ: المتحدث قد يذكر إجابة ثم يغيّرها.",spelling:"التهجئة الخاطئة تُحسب خطأ في الآيلتس.",incomplete:"إجابتك ناقصة، تأكد أنها تكمل الجملة.",repeat:"لا تكرر الكلمات الموجودة في السؤال.",plural:"انتبه للمفرد والجمع (s).",limit:"التزم بعدد الكلمات المسموح.",other:"اقرأ الأسئلة قبل الاستماع وحدد الكلمات المفتاحية.",blank:"لا تترك أي فراغ فارغاً."})[top]}</p></div>`})()}
+   <div class="grid g2" style="margin-top:16px">
+     <div class="card"><h3 style="margin-top:0">🧭 Next steps</h3><ul class="next">
+       ${total<40?`<li><b>Focus on:</b> ${weakT[0][0]}. ${tips[weakT[0][0]]}</li>`:""}
+       ${wrong.length?`<li><b>Review these questions:</b> ${wrong.map(n=>`<button class="small-btn" data-jump="${n}" style="margin:2px">${n}</button>`).join("")}<br><small>Each one shows the exact line from the recording and the trap.</small></li>`:"<li>🎉 No mistakes! Try listening again at 1× without pausing.</li>"}
+       <li>Listen to each part again <b>with the evidence lines open</b>. Can you hear the answer now?</li></ul>
+       <p class="note-ar ar">راجع الأسئلة الخاطئة واستمع مرة أخرى مع قراءة الجملة الدليل.</p>
+     </div>
+     <div class="card"><h3 style="margin-top:0">📏 IELTS Listening band table</h3>
+       <table class="bt"><tr><th>Score</th><th>Band</th><th>Score</th><th>Band</th></tr>
+       ${(()=>{const rows=[["39–40",9],["37–38",8.5],["35–36",8],["32–34",7.5],["30–31",7],["26–29",6.5],["23–25",6],["18–22",5.5],["16–17",5],["13–15",4.5]];let h="";for(let i=0;i<5;i++){const a=rows[i],b=rows[i+5];h+=`<tr><td class="${a[1]===band?"me":""}">${a[0]}</td><td class="${a[1]===band?"me":""}">${a[1]}</td><td class="${b[1]===band?"me":""}">${b[0]}</td><td class="${b[1]===band?"me":""}">${b[1]}</td></tr>`}return h})()}
+       </table></div>
+   </div>
+   <div class="sec-title"><div class="ico">🏅</div><h2>Your certificate</h2></div>
+   <div class="card" style="text-align:center"><p>Type your full name, then print or save the certificate as a PDF.</p>
+     <input class="namein" id="nameIn" placeholder="Your full name" value="${(S.name||"").replace(/"/g,"&quot;")}">
+     <button class="btn navy" id="printCert">🖨️ Print / Save as PDF</button></div>
+   <div class="cert" id="certPrint" style="margin-top:16px"><div class="cert-in">
+     <div style="font-size:46px">💓</div>
+     <div style="letter-spacing:3px;font-weight:800;color:var(--ocean)">CERTIFICATE OF ACHIEVEMENT</div>
+     <h2>IELTS Listening 6 · Healthy Moves</h2>
+     <div>This certifies that</div>
+     <div class="nm" id="certName">${S.name||"Your Name"}</div>
+     <div>completed a full IELTS Listening practice test (40 questions, four parts).</div>
+     <div class="meta"><div>Score<b>${total}/40</b></div><div>Estimated band<b>${band}</b></div><div>Date<b style="font-size:20px">${new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})}</b></div></div>
+     <div style="margin-top:22px;color:#6a4d63">LSC 0316 · New Batch 202620<br>Designed by: <b>Nazila Motahari</b></div>
+   </div></div>`;
+  $("#nameIn").oninput=e=>{S.name=e.target.value;$("#certName").textContent=S.name||"Your Name"};
+  $("#printCert").onclick=()=>{if(!S.name.trim()){toast("Please type your name first");$("#nameIn").focus();return}try{window.print()}catch(e){toast("Printing is blocked here. Open the GitHub page to print.")}};
+  if(band>=6) setTimeout(()=>confetti(220),300);
+}
+
+/* =====================================================================
+   SAVE / LOAD (JSON file)
+   ===================================================================== */
+$("#saveBtn").onclick=()=>{
+  const nm=S.name||"student";
+  const data={app:"IELTS-Listening-6-Healthy-Moves",version:1,saved:new Date().toISOString(),state:S};
+  const blob=new Blob([JSON.stringify(data,null,1)],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=`IELTS_Listening_6_${(nm||"student").replace(/[^\w\- ]/g,"").replace(/\s+/g,"_")}.json`;document.body.appendChild(a);a.click();a.remove();
+  toast("💾 Saved! Keep the file safe.");
+};
+$("#loadBtn").onclick=()=>$("#loadFile").click();
+$("#loadFile").onchange=e=>{
+  const f=e.target.files[0];if(!f)return;const rd=new FileReader();
+  rd.onload=()=>{try{const d=JSON.parse(rd.result);if(d.app!=="IELTS-Listening-6-Healthy-Moves")throw 0;
+    Object.assign(S,{ans:{},checked:{1:false,2:false,3:false,4:false},name:"",predict:{}},d.state);
+    $$(".fb").forEach(x=>{x.className="fb";x.innerHTML=""});$$(".gap").forEach(g=>g.classList.remove("ok","bad","warn"));$$(".opt").forEach(o=>o.classList.remove("right","wrongsel"));
+    fillInputs();[1,2,3,4].forEach(p=>{$("#ps"+p).textContent="";if(S.checked[p])checkPart(p,true)});updateDock();updateNav();if(curView==="res")renderResults();if(curView==="warm")buildWarm();
+    toast("📂 Welcome back"+(S.name?", "+S.name:"")+"! Answers loaded.")}catch(err){toast("⚠️ That file is not from this app.")}};
+  rd.readAsText(f);e.target.value="";
+};
+
+/* =====================================================================
+   ARABIC TOGGLE, BUBBLES, CONFETTI
+   ===================================================================== */
+$("#arBtn").onclick=()=>{document.body.classList.toggle("showar");$("#arBtn").classList.toggle("on");toast(document.body.classList.contains("showar")?"Arabic help ON":"Arabic help OFF")};
+(function(){const b=$("#sky");
+ const N=["✦","✧","♥","✦"];
+ for(let i=0;i<14;i++){const d=document.createElement("span");d.className="spark";d.textContent=N[i%N.length];d.style.cssText=`left:${3+Math.random()*94}%;font-size:${20+Math.random()*20}px;animation-duration:${7+Math.random()*7}s;animation-delay:${-Math.random()*12}s`;b.appendChild(d)}
+ const e=document.getElementById("eq");if(e){let h="";for(let k=0;k<36;k++)h+=`<i style="animation-duration:${.35+Math.random()*.7}s;animation-delay:${-Math.random()}s"></i>`;e.innerHTML=h}
+})();
+
+const cv=$("#confetti"),cx=cv.getContext("2d");let parts=[],raf=null;
+function size(){cv.width=innerWidth;cv.height=innerHeight}addEventListener("resize",size);size();
+const CC=["#ff1f8e","#ffe14d","#00d1c1","#ff5fb4","#7af5ea","#ff8a00","#5b2a86"];
+function confetti(n){for(let i=0;i<n;i++)parts.push({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*.4,vx:(Math.random()-.5)*4,vy:2+Math.random()*4,r:4+Math.random()*6,c:CC[i%CC.length],a:Math.random()*6,va:(Math.random()-.5)*.3,shape:Math.random()<.3?"o":"r"});if(!raf)loop()}
+function burst(x,y,n){for(let i=0;i<n;i++){const ang=Math.random()*Math.PI*2,sp=2+Math.random()*5;parts.push({x,y,vx:Math.cos(ang)*sp,vy:Math.sin(ang)*sp-2,r:3+Math.random()*4,c:CC[i%CC.length],a:0,va:.2,shape:"o"})}if(!raf)loop()}
+function loop(){cx.clearRect(0,0,cv.width,cv.height);parts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.06;p.a+=p.va;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;if(p.shape==="o"){cx.beginPath();cx.arc(0,0,p.r*.6,0,7);cx.fill()}else cx.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);cx.restore()});parts=parts.filter(p=>p.y<cv.height+30);if(parts.length)raf=requestAnimationFrame(loop);else{raf=null;cx.clearRect(0,0,cv.width,cv.height)}}
+
+/* =====================================================================
+   INIT
+   ===================================================================== */
+buildParts(); [1,2,3,4].forEach(setupAudio); bindInputs(); fillInputs(); updateDock(); buildWarm();
+window.addEventListener("beforeunload",e=>{if(Object.keys(S.ans).length){e.preventDefault();e.returnValue=""}});
+</script>
+</body>
+</html>
